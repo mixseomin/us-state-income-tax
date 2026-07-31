@@ -1,0 +1,2309 @@
+{
+  "states": [
+    {
+      "state": "Alabama",
+      "abbr": "AL",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 3000,
+      "standardDeductionMFJ": 8500,
+      "bracketsSingle": [
+        {
+          "upTo": 500,
+          "rate": 0.02
+        },
+        {
+          "upTo": 3000,
+          "rate": 0.04
+        },
+        {
+          "upTo": -1,
+          "rate": 0.05
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 1000,
+          "rate": 0.02
+        },
+        {
+          "upTo": 6000,
+          "rate": 0.04
+        },
+        {
+          "upTo": -1,
+          "rate": 0.05
+        }
+      ],
+      "notes": "Graduated 2%/4%/5% on Alabama taxable income; top 5% rate applies above $3,000 (single) / $6,000 (MFJ). Standard deduction is income-based and phases down (Ala. Code 40-18-15): Single max $3,000 for AGI under $25,500, reduced $25 per $500 of AGI above $25,500, floor $2,500; MFJ max $8,500 for AGI under $25,500, reduced $175 per $500 of AGI above $25,500, floor $5,000. (MFS floor $2,500; Head of Family floor $2,000.) Personal exemption: $1,500 single / $3,000 MFJ; dependent exemption $1,000 (AGI <=$20k), $500 ($20,001-$100k), $300 (>$100k). Alabama uniquely allows deducting federal income tax paid from AL taxable income, lowering effective rates. Social Security fully exempt; all defined-benefit pension/retirement income exempt (federal, state, military, qualifying private/DB pensions). First $6,000 of defined-contribution distributions (401k/IRA) exempt for those 65+. Overtime-wage exemption expired June 30, 2025 (overtime fully taxable in 2026). Local occupational/wage taxes apply in some municipalities (e.g., Birmingham); no statewide county add-on to the income tax.",
+      "sources": [
+        "https://www.revenue.alabama.gov/faqs/how-much-is-the-alabama-standard-deduction/",
+        "https://law.justia.com/codes/alabama/title-40/chapter-18/article-1/section-40-18-15/",
+        "https://taxfoundation.org/location/alabama/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://nationaltaxreports.com/alabama-standard-deduction/",
+        "https://incometaxbystate.com/alabama"
+      ]
+    },
+    {
+      "state": "Alaska",
+      "abbr": "AK",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "Alaska has NO state individual income tax on wages or any other income (one of the 9 no-income-tax states; repealed its income tax in 1980). There is also no state-level sales tax, though some municipalities (107 localities) levy local sales taxes ranging ~1-7%. No local/city income taxes exist anywhere in Alaska. Social Security, pensions, and all retirement income are fully untaxed at the state level. Alaska residents also receive the annual Permanent Fund Dividend (PFD) from oil revenues; the PFD is taxable for FEDERAL purposes but not by the state (since there is no state income tax). No standard deduction or personal exemption applies because there is no income tax filing requirement. Confirmed unchanged for 2026 by Tax Foundation and AARP 2026 guides.",
+      "sources": [
+        "https://tax.alaska.gov/",
+        "https://taxfoundation.org/location/alaska/",
+        "https://www.aarp.org/states/alaska/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "Arizona",
+      "abbr": "AZ",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.025,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.025
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.025
+        }
+      ],
+      "notes": "Arizona uses a flat 2.5% individual income tax rate on all taxable income (fully phased in from 2023; lowest flat rate among states with an income tax). Standard deduction is tied to the FEDERAL standard deduction; per IRS 2026 inflation adjustments (incl. OBBBA): $16,100 single/MFS, $32,200 MFJ, $24,150 head of household. (The 2025 federal amounts were $15,750/$31,500/$23,625.) No local/city income taxes. Social Security benefits are fully exempt (subtracted from federal AGI). Up to $2,500 of US government, Arizona state/local government, and qualifying military/uniformed-services retirement pay is excludable; active-duty military pay and certain military retirement/survivor benefits are fully exempt. Personal/dependent exemptions were replaced by a $100-per-dependent tax credit. Taxpayers may itemize (largely conforming to federal itemized deductions) instead of taking the standard deduction. A charitable-contribution subtraction is available for those who take the standard deduction.",
+      "sources": [
+        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+        "https://azdor.gov/forms/individual-income-tax-highlights",
+        "https://www.nerdwallet.com/taxes/learn/arizona-state-income-tax-rates",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates/"
+      ]
+    },
+    {
+      "state": "Arkansas",
+      "abbr": "AR",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 2470,
+      "standardDeductionMFJ": 4940,
+      "bracketsSingle": [
+        {
+          "upTo": 5599,
+          "rate": 0
+        },
+        {
+          "upTo": 11199,
+          "rate": 0.02
+        },
+        {
+          "upTo": 15999,
+          "rate": 0.03
+        },
+        {
+          "upTo": 26399,
+          "rate": 0.034
+        },
+        {
+          "upTo": -1,
+          "rate": 0.039
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 5599,
+          "rate": 0
+        },
+        {
+          "upTo": 11199,
+          "rate": 0.02
+        },
+        {
+          "upTo": 15999,
+          "rate": 0.03
+        },
+        {
+          "upTo": 26399,
+          "rate": 0.034
+        },
+        {
+          "upTo": -1,
+          "rate": 0.039
+        }
+      ],
+      "notes": "Verified for 2026. Top marginal rate 3.9% (Act 1 of the 2024 Second Extraordinary Session cut it from 4.4% to 3.9%, effective Jan 1 2025, unchanged for 2026; no further cut passed the 2025 session). Arkansas uses a SINGLE bracket schedule applied identically to Single and MFJ (NOT doubled). Lower-income table for net income <= $94,700: 0% on first $5,599; 2% $5,600-$11,199; 3% $11,200-$15,999; 3.4% $16,000-$26,399; 3.9% above $26,399. (Official DFA tables historically printed the 4th tier near 3.7% in older years, but the current legislated/effective rates are 3.4% then 3.9% top - confirmed by Tax Foundation, which lists AR rates as 2.0% and 3.9%. Some third-party pages erroneously show a 3.7% top rate; this is outdated/incorrect.) For net income over $94,700 a separate two-tier table applies: first $4,700 at 2%, remainder at 3.9%, with a low-income bracket adjustment phasing the benefit out between ~$94,700 and ~$97,800-$99,000. Standard deduction is $2,470 PER TAXPAYER for 2026 (inflation-indexed, up from $2,410 in 2025); MFJ each claim $2,470 = $4,940 combined. Personal tax credit $29 per filer/spouse/dependent (a credit, not an exemption). NO local or city income taxes anywhere in Arkansas. Social Security fully exempt; up to $6,000 of retirement/pension income exempt per taxpayer; military retirement pay fully exempt.",
+      "sources": [
+        "https://taxfoundation.org/location/arkansas/",
+        "https://taxfoundation.org/blog/arkansas-income-tax-cut-rates/",
+        "https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/individual-income-tax/",
+        "https://legalclarity.org/arkansas-tax-brackets-rates-tables-and-deductions/",
+        "https://tax.thomsonreuters.com/news/arkansas-cuts-individual-and-corporate-income-tax-rates/",
+        "https://www.aarp.org/states/arkansas/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "California",
+      "abbr": "CA",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 5706,
+      "standardDeductionMFJ": 11412,
+      "bracketsSingle": [
+        {
+          "upTo": 11079,
+          "rate": 0.01
+        },
+        {
+          "upTo": 26264,
+          "rate": 0.02
+        },
+        {
+          "upTo": 41452,
+          "rate": 0.04
+        },
+        {
+          "upTo": 57542,
+          "rate": 0.06
+        },
+        {
+          "upTo": 72724,
+          "rate": 0.08
+        },
+        {
+          "upTo": 371479,
+          "rate": 0.093
+        },
+        {
+          "upTo": 445771,
+          "rate": 0.103
+        },
+        {
+          "upTo": 742953,
+          "rate": 0.113
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.123
+        },
+        {
+          "upTo": -1,
+          "rate": 0.133
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 22158,
+          "rate": 0.01
+        },
+        {
+          "upTo": 52528,
+          "rate": 0.02
+        },
+        {
+          "upTo": 82904,
+          "rate": 0.04
+        },
+        {
+          "upTo": 115084,
+          "rate": 0.06
+        },
+        {
+          "upTo": 145448,
+          "rate": 0.08
+        },
+        {
+          "upTo": 742958,
+          "rate": 0.093
+        },
+        {
+          "upTo": 891542,
+          "rate": 0.103
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.113
+        },
+        {
+          "upTo": 1485906,
+          "rate": 0.123
+        },
+        {
+          "upTo": -1,
+          "rate": 0.133
+        }
+      ],
+      "notes": "Graduated 1%-12.3% across nine regular brackets PLUS a 1% Behavioral Health Services Tax (formerly Mental Health Services Tax) on taxable income over $1,000,000, producing the 13.3% top marginal rate - highest in the nation. The $1M surcharge threshold is NOT doubled for MFJ; the extra 1% (13.3% effective) begins at $1,000,000 for ALL filing statuses. For MFJ this means the 13.3% tier ($1,000,000) starts BEFORE the regular 12.3% bracket ($1,485,907) - i.e. between $1,000,000 and $1,485,906 a joint filer pays 11.3% regular + 1% surcharge = 12.3% effective on that band, then 12.3% regular + 1% = 13.3% above ~$1,485,907; the bracket array models this as the 11.3% tier capping at $1M, 12.3% to $1,485,906, then 13.3% above. Brackets/standard deduction indexed annually to the California CPI (CCPI); the FTB applied a 2.971% inflation adjustment for the most recent indexed schedule. Standard deduction: $5,706 single/MFS, $11,412 MFJ/HOH/surviving spouse. California uses personal exemption CREDITS (not deductions), ~$149 per taxpayer/spouse. No local/city income taxes anywhere in CA. California does NOT tax Social Security benefits, but pensions/401(k)/IRA distributions ARE fully taxable as ordinary income. Capital gains taxed as ordinary income (no preferential rate). Separate State Disability Insurance (SDI) payroll deduction (~1.2%, no wage cap since 2024) is not an income tax but reduces take-home. NOTE: actual 2026-tax-year (filed 2027) figures are not yet published; values reflect the latest FTB-indexed schedule applicable for 2026 filing.",
+      "sources": [
+        "https://www.ftb.ca.gov/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.nerdwallet.com/taxes/learn/california-state-tax",
+        "https://paycheckcalculatorcalifornia.com/california-tax-brackets-2026/",
+        "https://www.ftb.ca.gov/file/personal/deductions/index.html"
+      ]
+    },
+    {
+      "state": "Colorado",
+      "abbr": "CO",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.044,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.044
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.044
+        }
+      ],
+      "notes": "Flat 4.40% individual income tax for tax year 2026 (statutory standing rate, down from prior 4.55%/4.50% via TABOR-driven reductions). TABOR surplus mechanisms can TEMPORARILY lower the rate further (e.g., to 4.25% in certain surplus years), but 4.40% is the baseline encoded for 2026. Colorado has NO separate state standard deduction or personal exemption: the state tax base STARTS from federal taxable income, which already reflects the federal standard deduction or federal itemized deductions, then applies Colorado-specific additions/subtractions. Standard deduction is therefore set to 0 intentionally. NO local or city income taxes (Denver/Aurora/Greenwood Village etc. impose a flat per-month Occupational Privilege Tax on employees/employers, but it is not an income tax). Social Security: residents 65+ can deduct ALL federally taxable Social Security benefits; ages 55-64 may deduct SS benefits subject to the pension/annuity income exclusion (up to $20,000 ages 55-64, up to $24,000 age 65+). Retirement/pension income exclusion of up to $20,000 (55-64) or $24,000 (65+) applies. Key credits: state EITC (percentage of federal EITC) and Child Tax Credit.",
+      "sources": [
+        "https://tax.colorado.gov/individual-income-tax-guide",
+        "https://tax.colorado.gov/sites/tax/files/documents/Individual_Income_Tax_Guide_January_2026.pdf",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://taxfoundation.org/location/colorado/",
+        "https://www.nerdwallet.com/taxes/learn/colorado-state-income-tax-rates",
+        "https://tax.thomsonreuters.com/news/colorado-includes-temporary-income-tax-and-sales-use-tax-rate-reductions-in-revised-tabor-refund-mechanisms/"
+      ]
+    },
+    {
+      "state": "Connecticut",
+      "abbr": "CT",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": 10000,
+          "rate": 0.02
+        },
+        {
+          "upTo": 50000,
+          "rate": 0.045
+        },
+        {
+          "upTo": 100000,
+          "rate": 0.055
+        },
+        {
+          "upTo": 200000,
+          "rate": 0.06
+        },
+        {
+          "upTo": 250000,
+          "rate": 0.065
+        },
+        {
+          "upTo": 500000,
+          "rate": 0.069
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0699
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 20000,
+          "rate": 0.02
+        },
+        {
+          "upTo": 100000,
+          "rate": 0.045
+        },
+        {
+          "upTo": 200000,
+          "rate": 0.055
+        },
+        {
+          "upTo": 400000,
+          "rate": 0.06
+        },
+        {
+          "upTo": 500000,
+          "rate": 0.065
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.069
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0699
+        }
+      ],
+      "notes": "CT taxes income with 7 graduated brackets, 2% to 6.99% top rate (verified vs Tax Foundation 2026). NO standard deduction - uses personal exemptions (up to $15,000 single / $24,000 MFJ, phasing out $1,000 per $1,000 of CT AGI above $30,000 single / $48,000 MFJ) plus personal tax credits (1%-75% of tax, based on AGI). The 2024 reform cut the two lowest rates (3%->2% and 5%->4.5%); still in effect for 2026. CT has a 'tax benefit recapture' that phases out the benefit of lower brackets for high earners, so very-high-income filers effectively pay the top rate on all income. No local/city income taxes. Social Security benefits exempt for lower/middle incomes (full exemption below $75k single/$100k MFJ federal AGI, phased above). Pension and annuity income 100% exempt below those AGI thresholds (fully eliminated at $100k single/$150k MFJ); partial in between. CT residents working in NY claim a credit for NY tax paid to avoid double tax.",
+      "sources": [
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://portal.ct.gov/DRS",
+        "https://www.aarp.org/states/connecticut/state-tax-guide/",
+        "https://ustax.tools/connecticut-tax-brackets-2026/"
+      ]
+    },
+    {
+      "state": "Delaware",
+      "abbr": "DE",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 3250,
+      "standardDeductionMFJ": 6500,
+      "bracketsSingle": [
+        {
+          "upTo": 2000,
+          "rate": 0
+        },
+        {
+          "upTo": 5000,
+          "rate": 0.022
+        },
+        {
+          "upTo": 10000,
+          "rate": 0.039
+        },
+        {
+          "upTo": 20000,
+          "rate": 0.048
+        },
+        {
+          "upTo": 25000,
+          "rate": 0.052
+        },
+        {
+          "upTo": 60000,
+          "rate": 0.0555
+        },
+        {
+          "upTo": -1,
+          "rate": 0.066
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 2000,
+          "rate": 0
+        },
+        {
+          "upTo": 5000,
+          "rate": 0.022
+        },
+        {
+          "upTo": 10000,
+          "rate": 0.039
+        },
+        {
+          "upTo": 20000,
+          "rate": 0.048
+        },
+        {
+          "upTo": 25000,
+          "rate": 0.052
+        },
+        {
+          "upTo": 60000,
+          "rate": 0.0555
+        },
+        {
+          "upTo": -1,
+          "rate": 0.066
+        }
+      ],
+      "notes": "Delaware taxes income with a graduated schedule, top rate 6.6% on taxable income over $60,000. First $2,000 of taxable income is taxed at 0%. Brackets are IDENTICAL for single and married-filing-jointly filers — Delaware does NOT widen brackets for joint filers (no marriage bonus). 2026 standard deduction: $3,250 single / $6,500 MFJ; additional $2,500 standard deduction for taxpayers age 65+ or blind. Filers may itemize instead. Personal credit: $110 per exemption (taxpayer, spouse, dependents) plus $110 additional for age 65+. Retirement: Social Security and Railroad Retirement benefits NOT taxable. Pension/eligible retirement income exclusion up to $12,500 for those age 60+ (up to $2,000 if under 60). No state sales tax. LOCAL TAX: City of Wilmington imposes 1.25% earned-income (wage) tax on residents and on nonresidents working in the city; no other DE municipality levies a local income tax. 2026 LAW STATUS: HB13 (proposed 6.75% over $125,000 and 6.95% over $250,000 brackets effective TY2026) was NOT enacted — DE General Assembly BillDetail shows it was substituted (HS2 for HB13, 'Lieu/Substituted' 4/3/2025) and never signed into law, so the long-standing 6.6% top rate over $60,000 remains in effect for tax year 2026.",
+      "sources": [
+        "https://revenue.delaware.gov/software-developer/tax-rate-changes/",
+        "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/",
+        "https://taxfoundation.org/location/delaware/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.tax-rates.org/delaware/income-tax",
+        "https://legis.delaware.gov/BillDetail/141813",
+        "https://www.aarp.org/states/delaware/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "District of Columbia",
+      "abbr": "DC",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": 10000,
+          "rate": 0.04
+        },
+        {
+          "upTo": 40000,
+          "rate": 0.06
+        },
+        {
+          "upTo": 60000,
+          "rate": 0.065
+        },
+        {
+          "upTo": 250000,
+          "rate": 0.085
+        },
+        {
+          "upTo": 500000,
+          "rate": 0.0925
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.0975
+        },
+        {
+          "upTo": -1,
+          "rate": 0.1075
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 10000,
+          "rate": 0.04
+        },
+        {
+          "upTo": 40000,
+          "rate": 0.06
+        },
+        {
+          "upTo": 60000,
+          "rate": 0.065
+        },
+        {
+          "upTo": 250000,
+          "rate": 0.085
+        },
+        {
+          "upTo": 500000,
+          "rate": 0.0925
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.0975
+        },
+        {
+          "upTo": -1,
+          "rate": 0.1075
+        }
+      ],
+      "notes": "DC taxes income with a graduated 7-bracket schedule (4% to 10.75%); top 10.75% rate on income over $1M. Brackets are identical for Single and MFJ (DC does not vary brackets by filing status) and are NOT inflation-indexed - the current schedule has been in effect for tax years beginning after 12/31/2021 and continues for 2026. Standard deduction is tied to the federal basic standard deduction: for TY2026 that is $16,100 single / $32,200 MFJ (up from $15,000 / $30,000 in TY2025; raised by IRS 2026 inflation adjustment and made permanent by OBBBA). Personal exemption is effectively $0 for most filers (suspended/conformed to federal). DC functions as both state and locality - no separate county/municipal income tax. Social Security benefits are fully excluded. Military retirement and up to $3,000 of certain government/military pension income may be excluded for those 62+.",
+      "sources": [
+        "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+        "https://tax.thomsonreuters.com/news/d-c-enacts-temporary-legislation-amending-conformity-with-various-irc-provisions-other-tax-changes/"
+      ]
+    },
+    {
+      "state": "Florida",
+      "abbr": "FL",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "Florida imposes NO individual income tax on wages, salaries, interest, dividends, capital gains, or any personal income. The Florida Constitution (Article VII, Section 5) prohibits a state personal income tax. There are no state standard deductions or personal exemptions because there is no income tax to apply them to. No local/municipal/county income taxes exist anywhere in Florida. Social Security benefits, pensions, IRA/401(k) distributions, and all retirement income are fully untaxed at the state level. Florida does levy a corporate income tax (5.5%) and a 6% statewide sales tax (avg combined state+local ~7.02%), but these do not affect individual wage income. No recent rate changes apply since there is no individual income tax rate. Verified for 2026 against Tax Foundation and AARP state tax guides.",
+      "sources": [
+        "https://floridarevenue.com/taxes/taxesfees/Pages/default.aspx",
+        "https://taxfoundation.org/location/florida/",
+        "https://www.aarp.org/states/florida/state-taxes-guide/",
+        "Florida Constitution Article VII, Section 5"
+      ]
+    },
+    {
+      "state": "Georgia",
+      "abbr": "GA",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.0499,
+      "standardDeductionSingle": 12000,
+      "standardDeductionMFJ": 24000,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.0499
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.0499
+        }
+      ],
+      "notes": "Flat 4.99% on all taxable income for tax year 2026. Georgia HB 463 (Georgia Economic Growth and Tax Relief Act of 2026), signed by Gov. Kemp May 11, 2026, effective July 1, 2026 but applying retroactively to tax years beginning on or after January 1, 2026, cut the flat rate from 5.19% (2025) directly to 4.99% for 2026. This accelerated and superseded the earlier HB 111 (2025) automatic 0.10-pt/yr step-down (which would have put 2026 at 5.09%); some payroll/withholding tables still show 5.09% because they predate the retroactive HB 463 change. Future annual reductions of 0.125 pts toward a 3.99% floor are possible if revenue triggers are met. Standard deduction for tax year 2026 = $12,000 single / $24,000 MFJ; these rise to $15,000 single / $30,000 MFJ for tax year 2027 (then step up $375 single / $750 MFJ per year toward $18,000 / $36,000). Personal/dependent exemption $4,000 per dependent (rises to $5,000 in 2027). No local or city income taxes in Georgia. Social Security benefits fully exempt. Retirement income exclusion up to $35,000 (age 62-64) or $65,000 (age 65+) per taxpayer, of which only $4,000 may be earned income (rises $5,000/person in 2027). New for 2026-2028: up to $1,750 of tip/overtime income exempt.",
+      "sources": [
+        "https://gov.georgia.gov/press-releases/2026-05-11/gov-kemp-signs-legislation-lowering-taxes-and-supporting-economic-growth",
+        "https://www.bdo.com/insights/tax/georgia-enacts-income-tax-reduction-bill",
+        "https://www.wilsonlewis.com/georgia-sine-die-2026-income-tax-cuts-and-targeted-relief/",
+        "https://www.paylocity.com/resources/tax-compliance/alerts/georgia-reduces-individual-income-tax-rates-for-2026/",
+        "https://dor.georgia.gov/taxes/important-tax-updates",
+        "https://www.nerdwallet.com/taxes/learn/georgia-state-tax"
+      ]
+    },
+    {
+      "state": "Hawaii",
+      "abbr": "HI",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 8000,
+      "standardDeductionMFJ": 16000,
+      "bracketsSingle": [
+        {
+          "upTo": 9600,
+          "rate": 0.014
+        },
+        {
+          "upTo": 14400,
+          "rate": 0.032
+        },
+        {
+          "upTo": 19200,
+          "rate": 0.055
+        },
+        {
+          "upTo": 24000,
+          "rate": 0.064
+        },
+        {
+          "upTo": 36000,
+          "rate": 0.068
+        },
+        {
+          "upTo": 48000,
+          "rate": 0.072
+        },
+        {
+          "upTo": 125000,
+          "rate": 0.076
+        },
+        {
+          "upTo": 175000,
+          "rate": 0.079
+        },
+        {
+          "upTo": 225000,
+          "rate": 0.0825
+        },
+        {
+          "upTo": 275000,
+          "rate": 0.09
+        },
+        {
+          "upTo": 325000,
+          "rate": 0.1
+        },
+        {
+          "upTo": -1,
+          "rate": 0.11
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 19200,
+          "rate": 0.014
+        },
+        {
+          "upTo": 28800,
+          "rate": 0.032
+        },
+        {
+          "upTo": 38400,
+          "rate": 0.055
+        },
+        {
+          "upTo": 48000,
+          "rate": 0.064
+        },
+        {
+          "upTo": 72000,
+          "rate": 0.068
+        },
+        {
+          "upTo": 96000,
+          "rate": 0.072
+        },
+        {
+          "upTo": 250000,
+          "rate": 0.076
+        },
+        {
+          "upTo": 350000,
+          "rate": 0.079
+        },
+        {
+          "upTo": 450000,
+          "rate": 0.0825
+        },
+        {
+          "upTo": 550000,
+          "rate": 0.09
+        },
+        {
+          "upTo": 650000,
+          "rate": 0.1
+        },
+        {
+          "upTo": -1,
+          "rate": 0.11
+        }
+      ],
+      "notes": "Hawaii taxes income with a 12-bracket graduated structure (1.40% to 11.00% top rate, among the highest state income tax rates in the US). No local/city income taxes. Standard deduction for tax year 2026 confirmed verbatim in Act 46 (SLH 2024) statute: $8,000 single / married filing separately, $16,000 married filing jointly / surviving spouse, $12,000 head of household (taxable years beginning after Dec 31 2025). PITFALL CONFIRMED: the Tax Foundation 2026 table lists the older $4,400/$8,800 figures (those are TY2025 returns filed in 2026); the statutory TY2026 amounts are $8,000/$16,000. Act 46 amends standard deductions in even-year steps (2024, 2026, 2028, 2030, 2031) and widens bracket income thresholds in odd years (2025, 2027, 2029); the 2025 bracket schedule above carries into TY2026 unchanged (verified against Act 46 statute bracket tables and Tax Foundation 2026). Bracket thresholds and rates for both single and MFJ match the Tax Foundation 2026 table exactly. Personal exemption: $1,144 per person, additional for age 65+, phases out at high income. Social Security benefits fully exempt. Qualifying employer-funded pension income excluded; employee 401(k) deferrals remain taxable. Capital gains taxed at a maximum alternative rate of 7.25%.",
+      "sources": [
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2024/SLH2024_Act46.pdf",
+        "https://tax.hawaii.gov/payrollupdate/",
+        "https://files.hawaii.gov/tax/news/announce/ann25-07.pdf",
+        "https://www.boh.com/blog/what-to-know-about-tax-season-in-hawaii"
+      ]
+    },
+    {
+      "state": "Idaho",
+      "abbr": "ID",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.053,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.053
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.053
+        }
+      ],
+      "notes": "Flat 5.3% individual income tax on all taxable income (tax year 2026), classified as flat by the Tax Foundation. Rate cut from 5.695% to 5.3% by House Bill 40, signed by Gov. Little March 6, 2025 and applied retroactively to Jan 1, 2025; same 5.3% applies in 2026 (confirmed by Idaho State Tax Commission, Tax Foundation 2026, and Governor's office). Idaho conforms to the federal AGI starting point and adopts the federal standard deduction ($16,100 single / $32,200 MFJ for 2026, reflecting OBBBA inflation adjustments); no separate state standard deduction amount and no personal exemptions. Idaho's rate schedule technically exempts the first roughly $4,489 (single/HOH) and $8,978 (MFJ) of taxable income before 5.3% applies, but the structure is effectively a single flat rate. No local or city income taxes in Idaho. Social Security benefits are fully exempt. Idaho offers a retirement-benefits deduction for qualifying recipients (certain government, military, firefighter, and police pensions) subject to age (65+, or 62+ if disabled) and income limits; HB 40 also expanded the exemption for military pensions. Grocery credit available to residents in lieu of taxing food.",
+      "sources": [
+        "https://tax.idaho.gov/taxes/income-tax/individual-income/individual-income-tax-rate-schedule/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://taxfoundation.org/location/idaho/",
+        "https://gov.idaho.gov/pressrelease/idaho-delivers-largest-income-tax-cut-in-state-history-sending-another-253-million-back-to-idahoans/"
+      ]
+    },
+    {
+      "state": "Illinois",
+      "abbr": "IL",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.0495,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.0495
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.0495
+        }
+      ],
+      "notes": "Flat 4.95% income tax on net income for tax year 2026 (confirmed by IL-700-T 2026 withholding booklet and DOR Informational Bulletin FY 2026-15). Graduated rates are prohibited by the Illinois Constitution (the 2020 'Fair Tax' graduated-rate amendment was rejected by voters). No standard deduction - Illinois has none. Instead it uses a personal exemption allowance: $2,925 per person for tax year 2026 (up from $2,850 in 2025), so an effective $5,850 for a married couple filing jointly, plus $2,925 per dependent; additional $1,000 exemption if taxpayer/spouse is 65+ and/or legally blind. The exemption is fully disallowed (=$0) if federal AGI exceeds $250,000 (single/all other filing statuses) or $500,000 (married filing jointly). Illinois starts from federal AGI, then largely exempts retirement income: Social Security benefits, qualified pension/annuity income, IRA and 401(k) distributions are subtracted out (Schedule M / Form IL-1040), making IL one of the most retirement-friendly tax states. No local/city income taxes anywhere in Illinois (no municipal wage tax). Other credits: property-tax credit (5% of IL property tax paid on principal residence), K-12 education expense credit, and earned income credit (20% of federal EITC).",
+      "sources": [
+        "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf",
+        "https://tax.illinois.gov/research/publications/bulletins/fy-2026-15.html",
+        "https://illinoiscomptroller.gov/state-agencies/bulletins-forms/payroll-bulletins/illinois-state-income-tax-exemptions-2026",
+        "https://tax.illinois.gov/questionsandanswers/answer.851.html",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates/"
+      ]
+    },
+    {
+      "state": "Indiana",
+      "abbr": "IN",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.0295,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.0295
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.0295
+        }
+      ],
+      "notes": "Flat 2.95% state individual AGI tax for 2026, down from 3.00% in 2025 (statutory phase-down continues: 2.90% scheduled for 2027, with potential further cuts toward 2.55% in even years from 2030 if revenue triggers met). NO standard deduction; Indiana uses exemptions that reduce state AGI: $1,000 base personal exemption per taxpayer/spouse plus $1,500 per dependent (additional $1,500 first-year exemption for a newly claimed dependent), plus age-65/blind add-on exemptions. All 92 counties levy a separate Local Income Tax (LIT) on resident AGI, ranging roughly 0.5%-3%+, so combined state+county burden runs about 3.45%-6%. Social Security and railroad retirement benefits are 100% deductible (not taxed by Indiana). Military pay and certain other items have specific add-backs/deductions. No city-level tax beyond county LIT.",
+      "sources": [
+        "https://taxfoundation.org/location/indiana/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+        "https://www.in.gov/dor/files/ib117.pdf",
+        "https://payroll.org/news-resources/news/news-detail/2025/12/12/six-indiana-counties-state-have-tax-rate-changes-in-2026",
+        "https://www.aarp.org/states/indiana/state-taxes-guide/"
+      ]
+    },
+    {
+      "state": "Iowa",
+      "abbr": "IA",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.038,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.038
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.038
+        }
+      ],
+      "notes": "Iowa applies a single flat individual income tax rate of 3.8% for tax year 2026, confirmed by the Iowa Department of Revenue 2026 rate announcement (Senate File 2442, May 2024). The flat rate applies to all levels of taxable income; the prior graduated brackets and 2024 phase-down (flat 4.82% in 2024 -> flat 3.8% in 2025/2026) are obsolete. Standard deduction: Iowa now couples to the FEDERAL standard deduction. For tax year 2026 the federal amounts (OBBBA, IRS C-CPI inflation-adjusted) are $16,100 single / $32,200 MFJ ($24,150 head of household) - NOT the 2024 $14,600/$29,200 nor the 2025 base $15,750/$31,500. Retirement income is fully exempt for taxpayers age 55+ (and disabled/surviving spouses) - pensions, IRA/401(k) distributions, annuities. Social Security benefits are 100% exempt. No local/city individual income tax on wages (former school district surtax repealed). Iowa eliminated its inheritance/estate tax effective 2025. Personal exemption is delivered as a credit ($40 single, $80 MFJ, $40 per dependent), not a deduction.",
+      "sources": [
+        "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+        "https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/individual-income-tax-provisions",
+        "https://taxfoundation.org/location/iowa/",
+        "https://nationaltaxreports.com/iowa-standard-deduction-2025-2026-guide/"
+      ]
+    },
+    {
+      "state": "Kansas",
+      "abbr": "KS",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 3605,
+      "standardDeductionMFJ": 8240,
+      "bracketsSingle": [
+        {
+          "upTo": 23000,
+          "rate": 0.052
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0558
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 46000,
+          "rate": 0.052
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0558
+        }
+      ],
+      "notes": "Two-bracket graduated system enacted by SB 1 (2024 Special Session), which consolidated the prior three brackets (3.1/5.25/5.7%) into two (5.20% up to the threshold, 5.58% above), effective retroactively to tax year 2024 and thereafter; rates unchanged for 2026. Bracket thresholds are fixed (not inflation-indexed): $23,000 for single/HOH/MFS, $46,000 for MFJ. Standard deductions are FIXED statutory amounts under K.S.A. 79-32,119 for tax year 2024 and all years thereafter (NOT inflation-indexed): Single $3,605, MFJ $8,240, HOH $6,180, MFS $4,120. (Note: HB2629, introduced Feb 2026, would raise these to $3,805/$8,640/$6,480 but is still pending in House Taxation committee and is NOT enacted for 2026 - do not use those figures.) Filers 65+ or blind get an extra deduction of $850 (single/HOH) / $700 (MFJ) per qualifying condition. Personal exemption: $9,160 single, $18,320 MFJ, plus $2,320 per dependent. Social Security benefits are FULLY exempt from Kansas income tax starting tax year 2024 (SB 1) regardless of income. Kansas does not allow local/city income taxes on wages. Kansas does NOT exempt most other retirement income (private pensions, 401(k)/IRA distributions are taxable); however certain public pensions (federal, Kansas state/local government, military, and railroad retirement) are exempt.",
+      "sources": [
+        "https://www.kslegislature.gov/b2025_26/laws/079_000_0000_chapter/079_032_0000_article/079_032_0119_section/079_032_0119_k/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.ksrevenue.gov/taxrates.html",
+        "https://www.ksrevenue.gov/faqs-taxii.html",
+        "https://tax.thomsonreuters.com/news/kansas-governor-signs-omnibus-tax-legislation-revising-individual-income-tax-rates/",
+        "https://www.aarp.org/states/kansas/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "Kentucky",
+      "abbr": "KY",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.035,
+      "standardDeductionSingle": 3360,
+      "standardDeductionMFJ": 3360,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.035
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.035
+        }
+      ],
+      "notes": "Flat tax. Rate cut from 4.0% to 3.5% effective Jan 1, 2026 (HB 1, 2025 session). Standard deduction is a single statewide amount of $3,360 for 2026 (announced by DOR Sep 2025, +$90 inflation adjustment, set annually per KRS 141.081); it does NOT vary by filing status, so MFJ is also $3,360 (a married couple filing a joint return claims one $3,360 deduction; spouses filing separately on a combined return each claim it). No personal exemptions. Social Security benefits are fully exempt. Up to $31,110 per person of other retirement income (pensions, IRA/401(k), annuities) is excluded; amounts above may be partially taxable based on service before/after Jan 1, 1998. IMPORTANT: many Kentucky cities and counties levy LOCAL occupational license taxes on wages (gross-wage payroll tax, not on KY taxable income) - e.g. Louisville Metro ~2.2%, Lexington-Fayette 2.25%, Covington 2.45%, Bowling Green ~1.85%. These are separate from the 3.5% state tax. No state-level local add-on to the income tax itself.",
+      "sources": [
+        "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2026-Standard-Deduction.aspx",
+        "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf",
+        "https://taxnews.ey.com/news/2025-0543-kentucky-lowers-personal-income-tax-rate-effective-january-1-2026",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates/",
+        "https://www.aarp.org/states/kentucky/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "Louisiana",
+      "abbr": "LA",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.03,
+      "standardDeductionSingle": 12875,
+      "standardDeductionMFJ": 25750,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.03
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.03
+        }
+      ],
+      "notes": "Flat 3% individual income tax on all taxable income for periods beginning on/after Jan 1, 2025 (Act 11, 2024 Third Extraordinary Session), replacing the prior graduated 1.85%/3.5%/4.25% brackets. 2026 CPI-U-indexed standard deduction = $12,875 single/MFS and $25,750 MFJ/HoH/qualifying surviving spouse (per LA DOR 2026 withholding form L-1306-1 and Feb 2026 proposed regulation; based on CPI-U data as of Dec 1, 2025, base statutory was $12,500/$25,000 for 2025 with annual indexing starting Jan 1, 2026; final 2026-return amounts may differ marginally on Jan 2026 CPI-U). Withholding formulas use a .0309 factor (embedded withholding factor), but the statutory income tax rate is 3%. No local/city/parish income taxes in Louisiana. Federal income tax deduction for individuals was repealed as part of the reform. Social Security benefits are exempt; qualified retirement income exclusions retained (e.g., up to $6,000 exemption for certain pension/annuity income for taxpayers 65+, plus full exclusion for federal/state/local government and certain other qualifying retirement benefits). Personal exemption credits from the old system were folded into the larger standard deduction.",
+      "sources": [
+        "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/what-are-the-individual-income-tax-rates-and-brackets/",
+        "https://dam.ldr.la.gov/lawspolicies/RIB-25-012-Louisiana-Individual-Income-Tax-Reform-1.pdf",
+        "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf",
+        "https://dam.ldr.la.gov/lawspolicies/02-10-2026%20Proposed%20Regulation.pdf",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates/"
+      ]
+    },
+    {
+      "state": "Maine",
+      "abbr": "ME",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 15300,
+      "standardDeductionMFJ": 30600,
+      "bracketsSingle": [
+        {
+          "upTo": 27400,
+          "rate": 0.058
+        },
+        {
+          "upTo": 64850,
+          "rate": 0.0675
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0715
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 54850,
+          "rate": 0.058
+        },
+        {
+          "upTo": 129750,
+          "rate": 0.0675
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0715
+        }
+      ],
+      "notes": "Maine taxes wage income with a graduated 3-bracket schedule for TY2026 (inflation-adjusted by Maine Revenue Services): 5.8%, 6.75%, 7.15%. Brackets are on Maine taxable income. Standard deduction TY2026: Single/MFS $15,300; MFJ $30,600; HoH $22,950. Personal exemption $5,300 per taxpayer (and spouse if MFJ); both standard deduction and personal exemption phase out at higher incomes. NO local/city income taxes in Maine. Social Security benefits are fully exempt from Maine income tax. Up to $45,864 (TY2025 figure, indexed) of eligible pension/retirement income may be deducted (reduced by SS benefits received). HoH brackets: <$41,100 at 5.8%, $41,100-$97,300 at 6.75%, $97,300+ at 7.15%. Verified against Maine Revenue Services 2026 rate schedule and Thomson Reuters announcement.",
+      "sources": [
+        "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2026.pdf",
+        "https://tax.thomsonreuters.com/news/maine-announces-individual-income-tax-rate-schedules-personal-exemption-standard-deduction-for-2026/",
+        "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr.pdf",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+      ]
+    },
+    {
+      "state": "Maryland",
+      "abbr": "MD",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 3350,
+      "standardDeductionMFJ": 6700,
+      "bracketsSingle": [
+        {
+          "upTo": 1000,
+          "rate": 0.02
+        },
+        {
+          "upTo": 2000,
+          "rate": 0.03
+        },
+        {
+          "upTo": 3000,
+          "rate": 0.04
+        },
+        {
+          "upTo": 100000,
+          "rate": 0.0475
+        },
+        {
+          "upTo": 125000,
+          "rate": 0.05
+        },
+        {
+          "upTo": 150000,
+          "rate": 0.0525
+        },
+        {
+          "upTo": 250000,
+          "rate": 0.055
+        },
+        {
+          "upTo": 500000,
+          "rate": 0.0575
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.0625
+        },
+        {
+          "upTo": -1,
+          "rate": 0.065
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 1000,
+          "rate": 0.02
+        },
+        {
+          "upTo": 2000,
+          "rate": 0.03
+        },
+        {
+          "upTo": 3000,
+          "rate": 0.04
+        },
+        {
+          "upTo": 150000,
+          "rate": 0.0475
+        },
+        {
+          "upTo": 175000,
+          "rate": 0.05
+        },
+        {
+          "upTo": 225000,
+          "rate": 0.0525
+        },
+        {
+          "upTo": 300000,
+          "rate": 0.055
+        },
+        {
+          "upTo": 600000,
+          "rate": 0.0575
+        },
+        {
+          "upTo": 1200000,
+          "rate": 0.0625
+        },
+        {
+          "upTo": -1,
+          "rate": 0.065
+        }
+      ],
+      "notes": "Graduated state tax 2%-6.5%. Budget Reconciliation and Financing Act of 2025 (Ch.604) added two new high-earner brackets effective TY2025+: 6.25% (single $500,001-$1M; MFJ $600,001-$1.2M) and 6.5% (single over $1M; MFJ over $1.2M). LOCAL COUNTY/CITY income tax is mandatory on top of state: each of 23 counties + Baltimore City sets its own rate; the Act RAISED the local maximum to 3.30% for tax years beginning after Dec 31, 2025 (TY2026), up from the prior 3.20% cap. Range runs from 2.25% (Worcester, lowest) to 3.30% max; combined top marginal rate is ~9.8% (6.5% state + 3.30% local). Standard deduction for 2026 is a FIXED dollar amount ($3,350 single/MFS/dependent; $6,700 MFJ/HOH/QSS), indexed to COLA going forward. The Act ELIMINATED the prior income-based phase-in (it is NO LONGER 15% of MD AGI with a floor/cap). New 2% surtax on net capital gains for filers with federal AGI over $350,000 (effective TY2025+, with exceptions). Itemized deductions phased out: reduced by 7.5% of federal AGI above $200,000 ($100,000 if MFS), effective TY2025+. Social Security benefits are fully exempt from MD state tax. Pension/retirement income exclusion (up to ~$39,500 for 2026, age 65+/disabled) plus a separate military retirement subtraction. Personal exemptions ($3,200 base, phased out at higher AGI) are taken separately, not part of the standard deduction.",
+      "sources": [
+        "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/alerts/tax-alert-changes-to-standard-and-itemized-deductions-and-to-state-and-local-income-tax-rates-from-the-2025-legislative-session.pdf",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://taxfoundation.org/location/maryland/",
+        "https://www.citrincooperman.com/In-Focus-Resource-Center/Sweeping-Maryland-Tax-Changes-Enacted-in-FY-2026-Budget-Bill"
+      ]
+    },
+    {
+      "state": "Massachusetts",
+      "abbr": "MA",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.05,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": 1107750,
+          "rate": 0.05
+        },
+        {
+          "upTo": -1,
+          "rate": 0.09
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 1107750,
+          "rate": 0.05
+        },
+        {
+          "upTo": -1,
+          "rate": 0.09
+        }
+      ],
+      "notes": "Flat 5% tax on most taxable income (wages, interest, dividends, long-term capital gains). 4% \"Fair Share\" millionaire surtax applies to taxable income above $1,107,750 for tax year 2026 (inflation-adjusted up from $1,083,150 in 2025), making the effective top rate 9%. The surtax threshold is the SAME for Single and MFJ (it is per-return, not doubled for joint filers, creating a marriage penalty). No standard deduction; MA uses personal exemptions instead: $4,400 single/MFS, $6,800 head of household, $8,800 MFJ, plus $1,000 per dependent and additional exemptions for age 65+ and blindness. Short-term capital gains taxed at 8.5% (separate rate, not in wage schedule). No local/city income taxes. Social Security benefits are fully exempt from MA income tax. Most government and private pension income is taxable, but contributory federal/MA public pensions and Social Security are excluded. Personal exemptions and several credits (e.g., circuit breaker, earned income credit, child/family credit) reduce liability.",
+      "sources": [
+        "https://www.mass.gov/info-details/massachusetts-tax-rates",
+        "https://www.mass.gov/info-details/massachusetts-4-surtax-on-taxable-income",
+        "https://news.bloombergtax.com/payroll/massachusetts-releases-draft-2026-withholding-methods",
+        "https://www.mass.gov/info-details/massachusetts-personal-income-tax-exemptions",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+      ]
+    },
+    {
+      "state": "Michigan",
+      "abbr": "MI",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.0425,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.0425
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.0425
+        }
+      ],
+      "notes": "Flat 4.25% individual income tax for tax year 2026, officially confirmed by Michigan Treasury (Apr 15, 2026) - FY2025 general fund revenue fell 1.56% and inflation was 2.70%, which did NOT trigger the statutory rate-reduction formula, so the rate stays at 4.25% (the temporary 4.05% rate applied only to 2023). No standard deduction; instead Michigan uses a personal/dependency exemption of $5,900 per taxpayer and dependent for 2026 (up from $5,800 in 2025), so roughly $5,900 single / $11,800 MFJ for two exemptions, functioning as the base subtraction from AGI. Social Security benefits are fully exempt. Public Act 4 of 2023 phases out the retirement-income tax: for TY2026 taxpayers (regardless of birth year) may deduct combined public and private retirement/pension benefits up to the inflation-adjusted maximum (tiered by birth year, fully phased in by 2026). PA 24 of 2025 lets taxpayers born after 1952 and aged 67+ claim both the standard/senior deduction and the Social Security deduction for TY2026-2028. 24 Michigan cities levy a local income tax under the Uniform City Income Tax Ordinance (Act 284 of 1964): Detroit 2.4% resident / 1.2% nonresident; Grand Rapids and Saginaw 1.5% / 0.75%; ~20 other cities 1% / 0.5%.",
+      "sources": [
+        "https://www.michigan.gov/treasury/news/2026/04/15/state-individual-income-tax-rate-for-2026-tax-year-determined",
+        "https://www.michigan.gov/treasury/reference/taxpayer-notices/2026/04/15/425-income-tax-rate-for-individuals-and-fiduciaries-in-2026-tax-year",
+        "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf",
+        "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2025/446_Withholding-Guide_2025.pdf",
+        "https://taxfoundation.org/location/michigan/",
+        "https://www.michigan.gov/taxes/iit/tax-guidance/tax-situations/retirement-and-pension-benefits",
+        "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax"
+      ]
+    },
+    {
+      "state": "Minnesota",
+      "abbr": "MN",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 15300,
+      "standardDeductionMFJ": 30600,
+      "bracketsSingle": [
+        {
+          "upTo": 33310,
+          "rate": 0.0535
+        },
+        {
+          "upTo": 109430,
+          "rate": 0.068
+        },
+        {
+          "upTo": 203150,
+          "rate": 0.0785
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0985
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 48700,
+          "rate": 0.0535
+        },
+        {
+          "upTo": 193480,
+          "rate": 0.068
+        },
+        {
+          "upTo": 337930,
+          "rate": 0.0785
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0985
+        }
+      ],
+      "notes": "Graduated tax, 4 rates (5.35%, 6.80%, 7.85%, 9.85%) unchanged for 2026; brackets adjusted up 2.369% for inflation over 2025. No local/city income taxes anywhere in MN. Standard deduction phases out for very high earners (reduced by 3% of AGI over a threshold). Dependent exemption: $5,300 per dependent for 2026 (also income-phased out). Social Security benefits: full subtraction for many filers, then phases out by AGI - many retirees pay no MN tax on SS. Other retirement income (pensions, 401k/IRA) is generally taxable; a Public Pension subtraction exists for certain public pensions. MFS standard deduction $15,300; HOH ~$23,000. Brackets/deductions apply to Minnesota taxable income.",
+      "sources": [
+        "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption",
+        "https://www.revenue.state.mn.us/sites/default/files/2025-12/inflation-adjusted-amounts-2026.pdf",
+        "https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+      ]
+    },
+    {
+      "state": "Mississippi",
+      "abbr": "MS",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.04,
+      "standardDeductionSingle": 2300,
+      "standardDeductionMFJ": 4600,
+      "bracketsSingle": [
+        {
+          "upTo": 10000,
+          "rate": 0
+        },
+        {
+          "upTo": -1,
+          "rate": 0.04
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 10000,
+          "rate": 0
+        },
+        {
+          "upTo": -1,
+          "rate": 0.04
+        }
+      ],
+      "notes": "Effectively flat: first $10,000 of taxable income is exempt (0%), with a single 4.0% rate on taxable income above $10,000 for tax year 2026 (down from 4.4% in 2025). The $10,000 exemption applies the same regardless of filing status. Standard deduction: $2,300 single / $4,600 MFJ. Personal exemptions (separate from standard deduction): $6,000 single, $12,000 MFJ, plus $1,500 per dependent. No local/city income taxes in Mississippi. All retirement income is fully exempt: Social Security, public and private pensions, IRA/401(k)/403(b) distributions, annuities, and military retirement pay, with no age or income limit. The rate phase-down was enacted by HB 1 (the Build Up Mississippi Act), signed March 27, 2025 (not the original SB 3095 Senate proposal); it schedules continued cuts (3.75% in 2027, 3.5% in 2028, 3.25% in 2029, ~3% by 2030) with a revenue-trigger mechanism aimed at eventual full elimination.",
+      "sources": [
+        "https://taxfoundation.org/location/mississippi/",
+        "https://taxfoundation.org/research/all/state/2026-state-tax-changes/",
+        "https://www.dor.ms.gov/individual/individual-income-tax-frequently-asked-questions",
+        "https://tax.thomsonreuters.com/news/mississippi-governor-signs-legislation-phasing-out-individual-income-tax/",
+        "https://www.aarp.org/states/mississippi/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "Missouri",
+      "abbr": "MO",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": 1348,
+          "rate": 0
+        },
+        {
+          "upTo": 2696,
+          "rate": 0.02
+        },
+        {
+          "upTo": 4044,
+          "rate": 0.025
+        },
+        {
+          "upTo": 5392,
+          "rate": 0.03
+        },
+        {
+          "upTo": 6740,
+          "rate": 0.035
+        },
+        {
+          "upTo": 8088,
+          "rate": 0.04
+        },
+        {
+          "upTo": 9436,
+          "rate": 0.045
+        },
+        {
+          "upTo": -1,
+          "rate": 0.047
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 1348,
+          "rate": 0
+        },
+        {
+          "upTo": 2696,
+          "rate": 0.02
+        },
+        {
+          "upTo": 4044,
+          "rate": 0.025
+        },
+        {
+          "upTo": 5392,
+          "rate": 0.03
+        },
+        {
+          "upTo": 6740,
+          "rate": 0.035
+        },
+        {
+          "upTo": 8088,
+          "rate": 0.04
+        },
+        {
+          "upTo": 9436,
+          "rate": 0.045
+        },
+        {
+          "upTo": -1,
+          "rate": 0.047
+        }
+      ],
+      "notes": "Graduated 8-bracket schedule, top rate 4.7% (confirmed against official 2026 MO DOR Withholding Formula as reproduced in the USDA/NFC 2026 bulletin, effective pay period 08/2026). Brackets apply to MISSOURI TAXABLE INCOME (after the standard deduction); thresholds are IDENTICAL for all filing statuses - only the standard deduction differs by status (Single/MFS/Married-spouse-works $16,100; Married-spouse-does-not-work/MFJ $32,200; Head of Household $24,150), tied to the federal standard deduction. NOTE: 2025 figures used $1,313 increments with the top rate over $9,191 - the 2026 schedule uses $1,348 increments with the top rate over $9,436; do not confuse the two. The 4.7% top rate was reached via SB 3 (2022) revenue triggers effective Jan 1, 2025; further 0.1pt cuts toward 4.5% possible if revenue triggers are met. HB 798 (2025 session) would have converted MO to a FLAT 4.7% rate with a standard deduction $4,000 above federal starting TY2026, but it was NOT enacted, so the graduated schedule above remains current law. Effective 2026, Missouri NO LONGER allows subtraction of federal income tax withheld. Social Security benefits are 100% exempt (full exemption phased in, complete since TY2024). Public/private pension and military retirement exclusions available. 100% of capital gains reported federally may be subtracted from Missouri AGI (effective TY2025). Local earnings taxes: Kansas City and St. Louis each levy a 1% earnings tax on wages of residents and on wages earned within the city by nonresidents (separate from state tax).",
+      "sources": [
+        "https://dor.mo.gov/forms/Withholding%20Formula_2026.pdf",
+        "https://help.nfc.usda.gov/bulletins/2026/1773783048.htm",
+        "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/",
+        "https://taxfoundation.org/location/missouri/",
+        "https://taxfoundation.org/blog/missouri-tax-plan-flat-income-tax-reform/",
+        "https://www.aarp.org/states/missouri/state-taxes-guide/"
+      ]
+    },
+    {
+      "state": "Montana",
+      "abbr": "MT",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": 47500,
+          "rate": 0.047
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0565
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 95000,
+          "rate": 0.047
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0565
+        }
+      ],
+      "notes": "Two-bracket graduated tax on ordinary income (incl. wages) under HB 337 (2025 session), effective tax year 2026. Top marginal rate cut from 5.9% (2025) to 5.65% in 2026; scheduled to fall further to 5.4% in 2027. Lower 4.7% bracket: Single/MFS up to $47,500, MFJ up to $95,000, Head of Household up to $71,250. Since the SB 399 reform Montana starts from federal taxable income and no longer computes its own standard deduction, so it effectively uses the federal standard deduction; Tax Foundation 2026 lists $16,100 single / $32,200 MFJ (matches 2026 federal amounts). No personal exemption. No local/city income taxes in Montana. Long-term capital gains taxed at separate, lower rates (3.0% / 4.1%), NOT in the ordinary-income brackets above. Montana exempts a portion of Social Security per federal taxability rules. Montana EITC increases to 20% of the federal EITC beginning tax year 2026.",
+      "sources": [
+        "https://revenue.mt.gov/news/recent-news/HB-337",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://taxfoundation.org/research/all/state/2026-state-tax-changes/",
+        "https://revenue.mt.gov/news/recent-news/2026-withholding-updates"
+      ]
+    },
+    {
+      "state": "Nebraska",
+      "abbr": "NE",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 8850,
+      "standardDeductionMFJ": 17700,
+      "bracketsSingle": [
+        {
+          "upTo": 4130,
+          "rate": 0.0246
+        },
+        {
+          "upTo": 24760,
+          "rate": 0.0351
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0455
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 8260,
+          "rate": 0.0246
+        },
+        {
+          "upTo": 49520,
+          "rate": 0.0351
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0455
+        }
+      ],
+      "notes": "Nebraska has a GRADUATED individual income tax with 3 brackets for tax year 2026 (down from 4). Under LB 754 (2023, Gov. Pillen) the top brackets were consolidated and the top marginal rate cut from 5.20% (2025) to 4.55% (2026), scheduled to drop to 3.99% in 2027. Lower rates 2.46% and 3.51% unchanged. Bracket dollar thresholds are inflation-indexed annually (statute 77-2715.03): 2026 single thresholds $4,130 and $24,760. By statute the married-filing-jointly brackets are exactly DOUBLE the single brackets, so MFJ thresholds are $8,260 and $49,520. Standard deduction is state-specific (NOT the federal amount) and inflation-indexed: $8,850 single / $17,700 MFJ for 2026 per Tax Foundation (2025 was ~$8,600/$17,200). Nebraska gives a personal exemption CREDIT (~$176 per exemption for 2026) rather than a deduction. Social Security benefits are 100% exempt beginning tax year 2024. Military retirement income is fully exempt. NO local or city income taxes in Nebraska.",
+      "sources": [
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.nebraskalegislature.gov/laws/statutes.php?statute=77-2715.03",
+        "https://taxfoundation.org/research/all/state/2026-state-tax-changes/",
+        "https://www.visaverge.com/taxes/nebraska-2026-income-tax-three-brackets-top-rate-4-55/",
+        "https://governor.nebraska.gov/gov-pillens-historic-income-tax-cuts-effective-january"
+      ]
+    },
+    {
+      "state": "Nevada",
+      "abbr": "NV",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "Nevada imposes NO individual (personal) income tax on wages, salaries, interest, dividends, capital gains, or retirement/Social Security income. No state standard deduction, personal exemption, or bracket schedule exists because there is no individual income tax. No local or city income taxes. State revenue comes from a 6.85% state sales/use tax (avg combined ~8.24% with local), gaming taxes, the Modified Business Tax (an employer payroll tax, not withheld from or owed by individual wage earners), and the Commerce Tax on business gross receipts. For 2026 there are no individual income tax brackets, rates, or filing requirements. Retirement income and Social Security benefits are fully exempt at the state level by virtue of there being no income tax. Confirmed by Tax Foundation 2026 (lists Nevada as forgoing individual and corporate income taxes).",
+      "sources": [
+        "Tax Foundation, 2026 Nevada Tax Rates & Rankings (taxfoundation.org/location/nevada/) - no individual income tax; 6.85% sales tax; Commerce Tax + payroll tax only",
+        "Tax Foundation 2026 State Tax Competitiveness Index - Nevada (taxfoundation.org/statetaxindex/states/nevada/)",
+        "Nevada Department of Taxation (tax.nv.gov) - no personal income tax; MBT and Commerce Tax only",
+        "AARP Nevada State Tax Guide 2026 (aarp.org/states/nevada/state-tax-guide/) - no state income tax"
+      ]
+    },
+    {
+      "state": "New Hampshire",
+      "abbr": "NH",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "New Hampshire has NO tax on wage/salary income (and never has). It historically taxed only interest and dividend income, but the Interest & Dividends (I&D) Tax was repealed effective January 1, 2025 (accelerated from 2027 to 2025 via 2023's HB 2). Confirmed by Tax Foundation 2026: NH joined the ranks of individual-income-tax-free states with the I&D elimination on Jan 1, 2025, and ranks #3 on the 2026 State Tax Competitiveness Index. For tax year 2026 there is no individual income tax of any kind on wages, salaries, self-employment, retirement income, Social Security, capital gains, or interest/dividends. No standard deduction or brackets apply (treat all as 0/empty). No state-level personal income tax means no personal exemption credits. No local/city income taxes. New Hampshire also has no general state sales tax. Revenue comes primarily from property taxes (~59.5%), other taxes (~23%), and a flat 7.5% corporate (business profits) tax. Caveat: a bill (HB 503-FN) was introduced in early 2025 to reinstate the I&D tax at 5%, but it did not become law; the I&D tax remains repealed as of 2026.",
+      "sources": [
+        "https://www.revenue.nh.gov/news-and-media/repeal-nh-interest-and-dividends-tax-now-effect",
+        "https://www.revenue.nh.gov/taxes-glance/interest-dividends-tax",
+        "https://taxfoundation.org/location/new-hampshire/",
+        "https://taxfoundation.org/research/all/state/2026-state-tax-competitiveness-index/",
+        "https://www.mclane.com/insights/nh-interest-and-dividends-tax-repealed-as-of-january-1/"
+      ]
+    },
+    {
+      "state": "New Jersey",
+      "abbr": "NJ",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": 20000,
+          "rate": 0.014
+        },
+        {
+          "upTo": 35000,
+          "rate": 0.0175
+        },
+        {
+          "upTo": 40000,
+          "rate": 0.035
+        },
+        {
+          "upTo": 75000,
+          "rate": 0.05525
+        },
+        {
+          "upTo": 500000,
+          "rate": 0.0637
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.0897
+        },
+        {
+          "upTo": -1,
+          "rate": 0.1075
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 20000,
+          "rate": 0.014
+        },
+        {
+          "upTo": 50000,
+          "rate": 0.0175
+        },
+        {
+          "upTo": 70000,
+          "rate": 0.0245
+        },
+        {
+          "upTo": 80000,
+          "rate": 0.035
+        },
+        {
+          "upTo": 150000,
+          "rate": 0.05525
+        },
+        {
+          "upTo": 500000,
+          "rate": 0.0637
+        },
+        {
+          "upTo": 1000000,
+          "rate": 0.0897
+        },
+        {
+          "upTo": -1,
+          "rate": 0.1075
+        }
+      ],
+      "notes": "Graduated tax (1.4%-10.75%), one of the highest top US rates. Single/MFS use Rate Table A (7 brackets); MFJ/HoH/QSS use Rate Table B (8 brackets - includes an extra 2.45% rung at $50k-$70k and wider lower brackets). The 8.97% rate spans $500k-$1M and the top 10.75% rate begins OVER $1,000,000 for BOTH Single and MFJ (they share the same $1M top threshold; MFJ does NOT hit 10.75% earlier). NO standard deduction - instead NJ allows a $1,000 personal exemption per filer/spouse/dependent ($1,500 per dependent), plus extra $1,000 for age 65+/blind/disabled. NO local/city income tax (Newark payroll tax is on employers, not a personal income tax like NYC's). Social Security benefits are FULLY EXEMPT from NJ income tax. Pension/retirement income exclusion: up to $100,000 MFJ / $75,000 single / $50,000 MFS for those 62+ with gross income at/under $150,000 (phased exclusion tiers between $100k-$150k). Property tax deduction up to $15,000 or $50 credit. NJ EITC = 40% of federal. A bill (S4930) proposed converting to a flat tax but is not enacted; the graduated schedule above remains in effect for TY2026.",
+      "sources": [
+        "https://www.nj.gov/treasury/taxation/taxtables.shtml",
+        "https://taxfoundation.org/location/new-jersey/",
+        "https://www.halfpricesoft.com/2026/taxrate-newjersey-2026/",
+        "https://www.nj.gov/treasury/taxation/njit3.shtml",
+        "https://www.nj.gov/treasury/taxation/pensionexclusion.shtml"
+      ]
+    },
+    {
+      "state": "New Mexico",
+      "abbr": "NM",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": 5500,
+          "rate": 0.015
+        },
+        {
+          "upTo": 16500,
+          "rate": 0.032
+        },
+        {
+          "upTo": 33500,
+          "rate": 0.043
+        },
+        {
+          "upTo": 66500,
+          "rate": 0.047
+        },
+        {
+          "upTo": 210000,
+          "rate": 0.049
+        },
+        {
+          "upTo": -1,
+          "rate": 0.059
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 8000,
+          "rate": 0.015
+        },
+        {
+          "upTo": 25000,
+          "rate": 0.032
+        },
+        {
+          "upTo": 50000,
+          "rate": 0.043
+        },
+        {
+          "upTo": 100000,
+          "rate": 0.047
+        },
+        {
+          "upTo": 315000,
+          "rate": 0.049
+        },
+        {
+          "upTo": -1,
+          "rate": 0.059
+        }
+      ],
+      "notes": "Taxes wage income. Graduated 6-bracket schedule (1.5%/3.2%/4.3%/4.7%/4.9%/5.9%) enacted by HB 252 (Laws 2024, Ch. 67), effective Jan 1, 2025 and continuing into 2026 — bottom rate cut from 1.7% to 1.5% and a new 4.3% bracket added. Single thresholds: 5500/16500/33500/66500/210000. MFJ (and HoH) thresholds: 8000/25000/50000/100000/315000. NO local/city income taxes (NM funds locally via Gross Receipts Tax, not a wage tax). NM conforms to the FEDERAL standard deduction (taxpayer enters federal Form 1040 line 12 on PIT-1), so 2026 amounts equal the OBBBA-adjusted IRS figures: $16,100 single / $32,200 MFJ ($24,150 HoH). Note: outdated sources still cite $14,600/$29,200 (pre-2025) — those are wrong for 2026. Social Security: exempt for AGI under $100,000 single / $150,000 MFJ (phases out above). Armed forces retirement pay deduction up to $30,000. HB 252 capped the capital-gains deduction at the greater of $2,500 or 40% of gains.",
+      "sources": [
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.tax.newmexico.gov/all-nm-taxes/current-historic-tax-rates-overview/personal-income-tax-rates/",
+        "https://www.nmlegis.gov/Sessions/24%20Regular/bills/house/HB0252.HTML",
+        "https://www.redw.com/hb-252-new-mexico-bill-restructures-tax-brackets-and-targets-capital-gains/",
+        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+        "https://www.aarp.org/states/new-mexico/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "New York",
+      "abbr": "NY",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 8000,
+      "standardDeductionMFJ": 16050,
+      "bracketsSingle": [
+        {
+          "upTo": 8500,
+          "rate": 0.039
+        },
+        {
+          "upTo": 11700,
+          "rate": 0.044
+        },
+        {
+          "upTo": 13900,
+          "rate": 0.0515
+        },
+        {
+          "upTo": 80650,
+          "rate": 0.054
+        },
+        {
+          "upTo": 215400,
+          "rate": 0.059
+        },
+        {
+          "upTo": 1077550,
+          "rate": 0.0685
+        },
+        {
+          "upTo": 5000000,
+          "rate": 0.0965
+        },
+        {
+          "upTo": 25000000,
+          "rate": 0.103
+        },
+        {
+          "upTo": -1,
+          "rate": 0.109
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 17150,
+          "rate": 0.039
+        },
+        {
+          "upTo": 23600,
+          "rate": 0.044
+        },
+        {
+          "upTo": 27900,
+          "rate": 0.0515
+        },
+        {
+          "upTo": 161550,
+          "rate": 0.054
+        },
+        {
+          "upTo": 323200,
+          "rate": 0.059
+        },
+        {
+          "upTo": 2155350,
+          "rate": 0.0685
+        },
+        {
+          "upTo": 5000000,
+          "rate": 0.0965
+        },
+        {
+          "upTo": 25000000,
+          "rate": 0.103
+        },
+        {
+          "upTo": -1,
+          "rate": 0.109
+        }
+      ],
+      "notes": "Graduated tax, 9 brackets, 3.9% to 10.9%. FY2026 budget (Gov. Hochul) cut the lowest five bracket rates by 0.1 pt for tax year 2026 (with another 0.1 pt cut scheduled for 2027): the four lowest brackets are now 3.9%/4.4%/5.15%/5.4% and the fifth bracket is 5.9%. Top three high-income brackets (9.65%/10.3%/10.9%) remain in effect through 2032 under the 2024 extension. LOCAL INCOME TAXES: New York City residents pay an additional NYC personal income tax (roughly 3.078%-3.876% graduated) on top of state tax; Yonkers residents pay a resident income tax surcharge equal to 16.75% of net state tax. Standard deduction: $8,000 single, $16,050 MFJ ($3,100 if claimed as a dependent; $8,000 married filing separately; $11,200 head of household). NY also offers personal/dependent exemptions ($1,000 per dependent; no personal exemption for the filer/spouse) plus various credits. RETIREMENT/SS: Social Security benefits are fully exempt from NY tax; federal/NY government and certain public pensions are fully exempt; private pension and other retirement income up to $20,000 per recipient (age 59.5+) may be excluded.",
+      "sources": [
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.tax.ny.gov/pit/",
+        "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-new-legislation-cut-taxes-middle-class-new-yorkers",
+        "https://ustax.tools/new-york-tax-brackets-2026/",
+        "https://www.nycaccountingconsulting.com/nyc-income-tax-2026/",
+        "https://www.cbiz.com/insights/article/tax-provisions-in-new-york-states-fiscal-year-2026-budget",
+        "https://www.nerdwallet.com/taxes/learn/new-york-state-tax"
+      ]
+    },
+    {
+      "state": "North Carolina",
+      "abbr": "NC",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.0399,
+      "standardDeductionSingle": 12750,
+      "standardDeductionMFJ": 25500,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.0399
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.0399
+        }
+      ],
+      "notes": "Flat individual income tax of 3.99% for tax year 2026 on all taxable income (down from 4.25% in 2025, 4.50% in 2024); Jan 1, 2026 was the final step of the rate phasedown enacted under S.L. 2023-134. Further automatic reductions (toward 3.49% in 2027 and lower in later years) occur only if state revenue triggers are met. Standard deduction: $12,750 single/MFS, $25,500 married filing jointly/surviving spouse, $19,125 head of household (confirmed unchanged for 2026 by NCDOR and Tax Foundation; a proposed increase to $13,000/$26,000 under S437 'Middle Class Momentum Act' is NOT enacted — still pending in committee). No personal exemptions. No local or city income taxes anywhere in NC. Social Security benefits are fully exempt. Other retirement income (pensions, 401k, IRA) is generally taxable, except qualifying federal/state/military retirement under the Bailey settlement is fully exempt. NC has no separate capital gains rate (taxed as ordinary income at the flat rate).",
+      "sources": [
+        "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/north-carolina-standard-deduction-or-north-carolina-itemized-deductions",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://taxfoundation.org/location/north-carolina/",
+        "https://www.ncleg.gov/BillLookup/2025/S437"
+      ]
+    },
+    {
+      "state": "North Dakota",
+      "abbr": "ND",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMFJ": 32200,
+      "bracketsSingle": [
+        {
+          "upTo": 48475,
+          "rate": 0
+        },
+        {
+          "upTo": 244825,
+          "rate": 0.0195
+        },
+        {
+          "upTo": -1,
+          "rate": 0.025
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 80975,
+          "rate": 0
+        },
+        {
+          "upTo": 298075,
+          "rate": 0.0195
+        },
+        {
+          "upTo": -1,
+          "rate": 0.025
+        }
+      ],
+      "notes": "ND taxes wages via a 3-rate graduated schedule from the 2023 reform (HB 1158): 0%, 1.95%, 2.50%. The 2026 withholding booklet confirms rates stay 0%/1.95%/2.50% for 2026. ND taxable income EQUALS federal taxable income, so ND has NO separate standard deduction or personal exemption; it effectively relies on the FEDERAL standard deduction, which for 2026 the IRS set at $16,100 single / $32,200 MFJ (Rev. Proc. 2025-32, OBBBA) - corrected from the 2025 amounts ($15,750 / $31,500). Bracket breakpoints shown are the official tax-year-2025 figures (latest posted by the Tax Commissioner); ND indexes brackets for inflation, so 2026 thresholds will shift slightly upward once officially published. The 0% first bracket means lower earners owe no ND income tax. Social Security benefits are FULLY exempt (deductible to the extent included in federal AGI). No local/city income taxes in North Dakota. The 2.50% top rate is among the lowest of states that tax income.",
+      "sources": [
+        "https://www.tax.nd.gov/individual-income-tax",
+        "https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2026-iit/2026-income-tax-withholding-rates-booklet.pdf",
+        "https://taxfoundation.org/location/north-dakota/",
+        "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+      ]
+    },
+    {
+      "state": "Ohio",
+      "abbr": "OH",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": 26050,
+          "rate": 0
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0275
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 26050,
+          "rate": 0
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0275
+        }
+      ],
+      "notes": "For tax year 2026 Ohio completes its move to a flat income tax under HB 96 (signed June 30, 2025). Nonbusiness taxable income at or below $26,050 is taxed at 0%; all income above $26,050 is taxed at a single flat 2.75% (same brackets for Single and MFJ - Ohio brackets do not differ by filing status). This is the final step of a phase-in: top rate fell from 3.5% to 3.125% in TY2025 and to 2.75% in TY2026. The $26,050 threshold is frozen (not inflation-indexed for 2025-2026). Despite being marketed as a flat tax, the $26,050 zero bracket makes the effective schedule a 2-step graduated structure, modeled here as such; this is the nation's second-lowest flat rate behind Arizona (2.5%). No traditional standard deduction; instead Ohio uses the $26,050 zero bracket plus personal/dependent exemptions of $2,400 (Ohio AGI <= $40,000), $2,150 (>$40,000 to <= $80,000), or $1,900 (> $80,000). Social Security benefits are fully exempt from Ohio income tax. Retirement income credit up to $200 per return (taxpayer 65+); senior citizen credit $50. Ohio's distinctive feature is widespread MUNICIPAL (city) income taxes - most cities levy roughly 1%-3% (commonly 2%-2.5%) on wages, collected by regional agencies RITA or CCA, generally based on where you work, separate from the state tax. School district income taxes also apply in ~200 districts. Business income gets a separate flat 3% rate above the $250,000 Business Income Deduction.",
+      "sources": [
+        "https://taxfoundation.org/location/ohio/",
+        "https://taxfoundation.org/research/all/state/2026-state-tax-changes/",
+        "https://www.plantemoran.com/explore-our-thinking/insight/2025/07/ohio-budget-bill-makes-significant-tax-changes-for-a-variety-of-taxpayers",
+        "https://policymattersohio.org/research/the-great-ohio-tax-shift-2026/",
+        "https://itrfoundation.org/ohios-new-2-75-flat-tax-puts-pressure-on-other-states/"
+      ]
+    },
+    {
+      "state": "Oklahoma",
+      "abbr": "OK",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 6350,
+      "standardDeductionMFJ": 12700,
+      "bracketsSingle": [
+        {
+          "upTo": 3750,
+          "rate": 0
+        },
+        {
+          "upTo": 4900,
+          "rate": 0.025
+        },
+        {
+          "upTo": 7200,
+          "rate": 0.035
+        },
+        {
+          "upTo": -1,
+          "rate": 0.045
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 7500,
+          "rate": 0
+        },
+        {
+          "upTo": 9800,
+          "rate": 0.025
+        },
+        {
+          "upTo": 14400,
+          "rate": 0.035
+        },
+        {
+          "upTo": -1,
+          "rate": 0.045
+        }
+      ],
+      "notes": "VERIFIED against the enrolled HB 2764 statutory text (signed 2025). Subsection D of 68 O.S. 2355, captioned 'For tax year 2026 and for subsequent tax years,' prescribes EXACTLY this schedule. Single/married-separate: 0% on first $3,750; 2.5% on the next $1,150 (to $4,900); 3.5% on the next $2,300 (to $7,200); 4.5% on the remainder. MFJ/HOH/surviving-spouse: 0% on first $7,500; 2.5% on next $2,300 (to $9,800); 3.5% on next $4,600 (to $14,400); 4.5% on remainder. HB 2764 cut the top marginal rate from 4.75% to 4.5% and consolidated the prior six-rate schedule into three NONZERO rates (2.5/3.5/4.5) plus a 0% bracket. NOTE on common confusion: press releases say 'three brackets' (counting the three nonzero rates); secondary sources (e.g. incometaxbystate.com) cite a 0.25%/0.75%/1.75%/2.75%/3.75%/4.75% or condensed 0.25%/2.75%/4.5% schedule, but the bill confirms 0.25%/2.75% rates belong to the 2024-2025 transition years (subsection C), NOT tax year 2026 — those secondary figures are wrong for 2026. Standard deduction is statutorily frozen at 2017 federal levels by HB 2348 (NOT inflation-indexed): $6,350 single/MFS, $9,350 HOH, $12,700 MFJ — unchanged for 2026. Personal exemption $1,000/person; personal/dependent exemptions and the $1,500 joint-filing credit limited to filers with MAGI <= $500,000. No local/municipal income taxes. Social Security fully exempt. Up to $10,000/person retirement-income exclusion (pensions, 401(k), IRA); military retirement 100% exempt (2025+). HB 2764 adds a revenue-trigger that further cuts all rates in 0.25-point increments toward 0% when revenue benchmarks are met; no additional cut is triggered for 2026 (subsection D rates above are the 2026 rates).",
+      "sources": [
+        "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
+        "https://taxfoundation.org/location/oklahoma/",
+        "https://oksenate.gov/press-releases/oklahoma-legislature-sends-comprehensive-tax-cuts-and-modernization-plan-governor",
+        "https://ocpathink.org/post/independent-journalism/income-tax-cut-path-to-zero-sent-to-stitt",
+        "https://okpolicy.org/standard-deduction/",
+        "https://www.aarp.org/states/oklahoma/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "Oregon",
+      "abbr": "OR",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 2910,
+      "standardDeductionMFJ": 5820,
+      "bracketsSingle": [
+        {
+          "upTo": 4550,
+          "rate": 0.0475
+        },
+        {
+          "upTo": 11400,
+          "rate": 0.0675
+        },
+        {
+          "upTo": 125000,
+          "rate": 0.0875
+        },
+        {
+          "upTo": -1,
+          "rate": 0.099
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 9100,
+          "rate": 0.0475
+        },
+        {
+          "upTo": 22800,
+          "rate": 0.0675
+        },
+        {
+          "upTo": 250000,
+          "rate": 0.0875
+        },
+        {
+          "upTo": -1,
+          "rate": 0.099
+        }
+      ],
+      "notes": "Oregon taxes wage income with a 4-bracket graduated structure (4.75%/6.75%/8.75%/9.9% top rate), verified against Tax Foundation 2026. The two lower bracket thresholds are inflation-indexed annually; the top two thresholds are statutory ($125,000 single / $250,000 MFJ). 2026 standard deductions: $2,910 single / $5,820 MFJ. Instead of a personal exemption deduction, Oregon gives a personal/dependent exemption CREDIT of $256 per exemption ($512 for MFJ), phased out at high income. Oregon allows a deduction for federal income taxes paid, capped (approx $7,250 single, AGI phaseout). LOCAL income taxes apply in the Portland metro area: Multnomah County Preschool for All and Metro Supportive Housing Services (separate from state tax). Social Security benefits are exempt from Oregon income tax. Most other retirement income (pensions, IRA/401k distributions) is fully taxable, with limited retirement-income credit and federal-pension subtraction. No state sales tax. No general rate cuts enacted for 2026.",
+      "sources": [
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://www.oregon.gov/dor/programs/individuals/pages/pit.aspx",
+        "https://www.aarp.org/states/oregon/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "Pennsylvania",
+      "abbr": "PA",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.0307,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.0307
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.0307
+        }
+      ],
+      "notes": "PA levies a flat 3.07% personal income tax on 8 classes of income (wages, interest, dividends, etc.); rate unchanged for 2026 and stable since 2004. NO standard deduction and NO personal exemption - PA does not allow them. Instead, low-income filers may qualify for Tax Forgiveness (Schedule SP credit) which can reduce or eliminate liability (e.g., a single filer with eligibility income up to ~$8,750 owes nothing; thresholds rise with dependents and a joint return adds ~$8,750 for a spouse, plus ~$9,500 per dependent). Retirement income is favorably treated: Social Security is NOT taxed, and distributions from qualified employer pensions, 401(k)s, and IRAs received after retirement age are exempt. LOCAL income taxes are significant and common in PA: most municipalities and school districts levy an Earned Income Tax (EIT, typically ~1%, collected via Act 32) plus a Local Services Tax (often $52/yr). Philadelphia imposes a separate city wage tax (~3.75% for residents in 2026, lower for non-residents) that is NOT part of the state 3.07% and is administered by the city; combined state+local for Philly residents is roughly 6.82%. PA does not allow itemized deductions and does not conform to federal AGI; it taxes compensation on a class-of-income basis.",
+      "sources": [
+        "Pennsylvania Department of Revenue - Personal Income Tax Rates (pa.gov/agencies/revenue/resources/tax-rates/personal-income-tax-rates)",
+        "PA DOR - Tax Forgiveness program & Schedule SP",
+        "Tax Foundation - 2026 State Individual Income Tax Rates and Brackets (taxfoundation.org/data/all/state/state-income-tax-rates-2026/)",
+        "City of Philadelphia - Wage Tax (Department of Revenue)"
+      ]
+    },
+    {
+      "state": "Rhode Island",
+      "abbr": "RI",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 10900,
+      "standardDeductionMFJ": 21800,
+      "bracketsSingle": [
+        {
+          "upTo": 82050,
+          "rate": 0.0375
+        },
+        {
+          "upTo": 186450,
+          "rate": 0.0475
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0599
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 82050,
+          "rate": 0.0375
+        },
+        {
+          "upTo": 186450,
+          "rate": 0.0475
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0599
+        }
+      ],
+      "notes": "RI taxes income with a 3-bracket graduated schedule (3.75% / 4.75% / 5.99%), and the SAME bracket thresholds apply to ALL filing statuses (single, MFJ, MFS, HoH) - brackets are NOT doubled for joint filers. 2026 inflation-adjusted thresholds (TY2026, RI Div. of Taxation ADV 2025-22): 3.75% up to $82,050, 4.75% from $82,050 to $186,450, 5.99% over $186,450 (these widened from TY2025 $79,900 / $181,650). No local/city income taxes in RI. Standard deduction 2026: $10,900 single/MFS, $21,800 MFJ & qualifying surviving spouse, $16,350 head of household. Personal exemption $5,100 per person (2026), in addition to the standard deduction. PHASEOUT: both the standard deduction and personal exemptions phase out for higher incomes - they begin phasing out at modified AGI of $254,250 and are fully eliminated ($0) once modified AGI reaches $283,250 (2026 thresholds), so high earners get no standard deduction/exemption. Social Security: RI exempts SS benefits for taxpayers below a federal-AGI threshold and at/below full retirement age; also a modification exempting up to ~$20,000 of qualified retirement income (pension/401k/IRA/annuity) for taxpayers at full retirement age under an AGI cap. Calculation starts from federal AGI with RI modifications. No recent rate cuts - the 3.75/4.75/5.99 structure is stable; only bracket widths and deductions/exemptions adjust annually for inflation.",
+      "sources": [
+        "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-11/ADV_2025_22_Inflation_Adjustments.pdf",
+        "https://news.bloombergtax.com/daily-tax-report-state/rhode-island-tax-division-announces-2026-inflation-adjusted-personal-income-tax-amounts",
+        "https://taxfoundation.org/location/rhode-island/",
+        "https://www.aarp.org/states/rhode-island/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "South Carolina",
+      "abbr": "SC",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 15000,
+      "standardDeductionMFJ": 30000,
+      "bracketsSingle": [
+        {
+          "upTo": 30000,
+          "rate": 0.0199
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0521
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 30000,
+          "rate": 0.0199
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0521
+        }
+      ],
+      "notes": "Major 2026 reform: H.4216 (Act 110), signed March 30, 2026, effective tax year 2026 (returns due April 15, 2027), replaced the old 3-bracket system (top 6.0%/6.2%) with a two-rate structure on TAXABLE income: 1.99% on income up to $30,000 and 5.21% above $30,000 (computed as 5.21% of income minus $966 to credit the lower-bracket benefit). Brackets are the SAME for Single and MFJ - NOT doubled for joint filers. The deduction shown is the new SC Income-Adjusted Deduction (SCIAD), which decouples SC from federal deductions and uses federal AGI as the starting point: $15,000 Single/MFS, $22,500 Head of Household, $30,000 MFJ/surviving spouse. SCIAD phases out as income rises - Single reduced by a fraction (numerator = federal AGI over $40,000, denominator $55,000), reaching $0 above the range top (Single $40,000-$95,000; HoH $60,000-$142,500; MFJ $80,000-$190,000). No local/city income taxes in SC. Social Security benefits fully exempt. Taxpayers 65+ may deduct up to $10,000 retirement income plus a $15,000 age-65 deduction (reduced by retirement deduction claimed). Future automatic rate cuts: from TY2027, if BEA projects individual income tax revenue growth >=5% (cap: cut cannot reduce revenue by more than $200M), the top rate steps down toward 1.99% and eventually toward full elimination; BEA sets new rate by Feb 15 each year. Note: Tax Foundation's published 2026 table predates the late-March 2026 enactment and still showed pre-H.4216 brackets (0%/3%/6%, std ded $8,350/$16,700); SC DOR H.4216 guidance is authoritative for TY2026.",
+      "sources": [
+        "https://dor.sc.gov/news/information-about-h-4216",
+        "https://dor.sc.gov/news/south-carolina-withholding-tables-updated-2026",
+        "https://dor.sc.gov/iit",
+        "https://www.scstatehouse.gov/sess126_2025-2026/bills/4216.htm",
+        "https://www.policyengine.org/us/south-carolina-2026-tax-changes",
+        "https://governor.sc.gov/news/2026-04/governor-mcmaster-ceremonially-signs-income-tax-bill-law",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+      ]
+    },
+    {
+      "state": "South Dakota",
+      "abbr": "SD",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "South Dakota imposes NO state individual income tax on any form of personal income, including wages, salaries, interest, dividends, capital gains, or retirement income (Social Security, pensions, 401(k)/IRA distributions are all untaxed). There is no personal income tax return to file with the state, and therefore no state standard deduction, personal exemption, or tax brackets. No local or municipal income taxes are levied by counties or cities. State revenue is raised primarily through sales/use tax (state rate 4.2% through tax year 2026, scheduled by 2023 SB 30 to revert to 4.5% on 2027-07-01) plus property taxes. South Dakota ranks 2nd on the Tax Foundation 2026 State Tax Competitiveness Index largely due to the absence of an income tax and estate/inheritance tax. This no-income-tax status is long-standing and unchanged for tax year 2026.",
+      "sources": [
+        "https://dor.sd.gov/",
+        "https://taxfoundation.org/location/south-dakota/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates/",
+        "https://www.aarp.org/states/south-dakota/state-tax-guide/"
+      ]
+    },
+    {
+      "state": "Tennessee",
+      "abbr": "TN",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "Tennessee imposes NO individual income tax on wages, salaries, or any earned income for tax year 2026. The Hall Income Tax, which formerly taxed only interest and dividend income (never wages), was phased down and fully repealed effective January 1, 2021; tax year 2021 onward has zero individual income tax. There are no state standard deductions or personal exemptions because there is no income tax to apply them against. No local or city income taxes exist in Tennessee. Social Security, pensions, retirement distributions, and investment income are all untaxed at the state level. Tennessee's state revenue relies primarily on a 7.00% state sales tax (plus local). (Note: Tennessee does levy a business franchise and excise tax on certain entities, but that is not an individual income tax on wages.)",
+      "sources": [
+        "https://www.tn.gov/revenue/taxes/hall-income-tax.html",
+        "https://taxfoundation.org/location/tennessee/",
+        "https://www.aarp.org/states/tennessee/state-taxes-guide/"
+      ]
+    },
+    {
+      "state": "Texas",
+      "abbr": "TX",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "Texas imposes NO state individual income tax on any income, including wages. There is no state standard deduction or personal exemption because there is no income tax return to file. The no-income-tax status is constitutionally entrenched: Article 8, Section 24-a of the Texas Constitution (added by voter-approved Proposition 4 in 2019) bars the legislature from taxing the net incomes of individuals; lifting it would require a future constitutional amendment. No local or city income taxes exist in Texas. Retirement income, pensions, and Social Security benefits are fully untaxed at the state level. Texas instead relies on sales tax (state base 6.25%, up to 8.25% with local) and relatively high property taxes (~1.4% effective rate on owner-occupied housing) for revenue. Confirmed by Tax Foundation 2026 (one of 9 no-income-tax states). No changes for tax year 2026.",
+      "sources": [
+        "https://comptroller.texas.gov/taxes/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://taxfoundation.org/location/texas/"
+      ]
+    },
+    {
+      "state": "Utah",
+      "abbr": "UT",
+      "hasIncomeTax": true,
+      "kind": "flat",
+      "flatRate": 0.0445,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": -1,
+          "rate": 0.0445
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": -1,
+          "rate": 0.0445
+        }
+      ],
+      "notes": "Flat 4.45% on all taxable income for tax year 2026, reduced from 4.5% (2025) by SB60 (2026 session) - the 6th consecutive annual cut from 4.95% in 2021 (4.85% 2022, 4.65% 2023, 4.55% 2024, 4.5% 2025, 4.45% 2026). No local/city income taxes in Utah. NO state standard deduction and NO itemized deductions; instead Utah uses the Taxpayer Tax Credit (a nonrefundable credit equal to 6% of the sum of federal deductions plus Utah personal exemptions, phased out by 1.3% of state taxable income above a threshold - higher earners get $0). Personal exemption of about $2,046 per dependent. Utah taxes Social Security benefits but offers a Social Security Benefits Credit that fully offsets the tax below income thresholds (single ~$45k MAGI, MFJ ~$75k), phasing out above. Military retirement pay is exempt via a nonrefundable credit. Starting point is federal AGI.",
+      "sources": [
+        "https://incometax.utah.gov/paying/tax-rates",
+        "https://taxfoundation.org/location/utah/",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://le.utah.gov/~2026/bills/static/SB0060.html",
+        "https://orbitax.com/news/country/article/Utah-Cuts-Individual-and-Corpo-61573"
+      ]
+    },
+    {
+      "state": "Vermont",
+      "abbr": "VT",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 7800,
+      "standardDeductionMFJ": 15600,
+      "bracketsSingle": [
+        {
+          "upTo": 45400,
+          "rate": 0.0335
+        },
+        {
+          "upTo": 110050,
+          "rate": 0.066
+        },
+        {
+          "upTo": 229550,
+          "rate": 0.076
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0875
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 75850,
+          "rate": 0.0335
+        },
+        {
+          "upTo": 183400,
+          "rate": 0.066
+        },
+        {
+          "upTo": 279450,
+          "rate": 0.076
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0875
+        }
+      ],
+      "notes": "Vermont graduated 4-bracket individual income tax for 2026: 3.35%, 6.60%, 7.60%, 8.75% (rates unchanged for years; thresholds inflation-indexed annually via the VT Dept of Taxes 2026 VT Rate Schedules, released Dec 22 2025). Single thresholds ($45,400/$110,050/$229,550) are well-attested across 2026 sources and internally consistent. MFJ thresholds shown ($75,850/$183,400/$279,450) are an ~1.67x-scaling APPROXIMATION, NOT official - Vermont's MFJ cutoffs are independently indexed, so verify against the official 2026 VT Rate Schedule PDF before production. STANDARD DEDUCTION corrected: prior $7,400/$14,850 were 2024 figures. Official VT 2025 standard deduction = $7,650 single / $15,300 MFJ (personal exemption $5,300; +$1,250 add-on per spouse age 65+/blind). For 2026, VT's published withholding exemption allowance rose to $5,400 (~+1.9%), so the 2026 standard deduction is ~$7,800 single / $15,600 MFJ (use $7,650/$15,300 as the official confirmed floor if the exact 2026 SD is needed). Personal exemption ~$5,400/person for 2026. NOTE: Vermont's filing-year RATE SCHEDULE brackets differ from its PAYROLL WITHHOLDING tables (withholding has a separate $3,925 single zero-bracket) - the figures here are filing brackets for Form IN-111. No local/city income taxes. Social Security fully exempt for filers with federal AGI below $50,000 (single)/$65,000 (MFJ), phasing out above. Vermont offers exclusions for some military/CSRS/federal retirement and a capped other-retirement-income exclusion. VT taxable income starts from federal taxable income with VT additions/subtractions.",
+      "sources": [
+        "https://tax.vermont.gov/individuals/personal-income-tax/rates",
+        "https://tax.vermont.gov/document/2026-vt-rate-schedules",
+        "https://tax.vermont.gov/filing-season-faqs",
+        "https://www.halfpricesoft.com/2026/taxrate-vermont-2026/",
+        "https://taxfoundation.org/location/vermont/",
+        "https://www.aarp.org/states/vermont/state-tax-guide0.html"
+      ]
+    },
+    {
+      "state": "Virginia",
+      "abbr": "VA",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 8750,
+      "standardDeductionMFJ": 17500,
+      "bracketsSingle": [
+        {
+          "upTo": 3000,
+          "rate": 0.02
+        },
+        {
+          "upTo": 5000,
+          "rate": 0.03
+        },
+        {
+          "upTo": 17000,
+          "rate": 0.05
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0575
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 3000,
+          "rate": 0.02
+        },
+        {
+          "upTo": 5000,
+          "rate": 0.03
+        },
+        {
+          "upTo": 17000,
+          "rate": 0.05
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0575
+        }
+      ],
+      "notes": "Graduated 2%-5.75% across 4 brackets; brackets are the SAME for Single and MFJ (Virginia does not widen brackets for joint filers). Brackets/rates unchanged since 2004, not inflation-indexed, identical for TY2025 and TY2026. Standard deduction for TY2026 is $8,750 single / $17,500 MFJ (MFS each claim $8,750). IMPORTANT: this enhanced deduction is NOT permanent. The 2025 budget (HB1600) set $8,750/$17,500 for TY2025 and TY2026 ONLY; under current law it is scheduled to SUNSET after TY2026 and revert to $3,000 single / $6,000 MFJ. 2026 bills to remove the sunset (HB12, SB7, SB676) did not pass (HB12 died in committee). Personal exemption: $930 per filer, $930 for spouse if MFJ, $930 per dependent (additional $800 exemptions for age 65+ and blind). Social Security benefits are FULLY exempt from Virginia tax. Age Deduction for taxpayers 65+: up to $12,000, income-tested above an AGI threshold for those born after 1939. Military retirement income deduction (phased up to $20,000). NO local or city income taxes anywhere in Virginia. Refundable Earned Income Tax Credit (15% of federal EITC) or non-refundable 20% Credit for Low-Income Individuals.",
+      "sources": [
+        "https://www.tax.virginia.gov/deductions",
+        "https://www.tax.virginia.gov/sites/default/files/taxforms/individual-income-tax/2026/760es-2026.pdf",
+        "https://www.tax.virginia.gov/news/new-virginia-tax-laws-july-1-2025",
+        "https://budget.lis.virginia.gov/amendment/2025/1/HB1600/Introduced/CR/4-14/3c/",
+        "https://www.policyengine.org/us/state-legislative-tracker/VA/va-hb12",
+        "https://www.nerdwallet.com/taxes/learn/virginia-state-tax",
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates/"
+      ]
+    },
+    {
+      "state": "Washington",
+      "abbr": "WA",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "Washington imposes NO individual income tax on wages or salaries for tax year 2026 - one of nine states without a broad personal income tax. No standard deduction or personal exemption exists because there is no wage income tax. No local or city income taxes on wages. Retirement income and Social Security are not taxed (no income tax exists). State revenue relies on sales/use tax and the B&O (business and occupation) gross-receipts tax. Separately, Washington levies a 7% excise tax on long-term capital gains above an inflation-indexed annual threshold (about $262,000 for 2025/2026), with a 9.9% rate tier on gains above $1M; this is a capital gains excise tax and does NOT apply to wage/salary income. Note: the 2026 legislature adopted a 9.9% 'millionaires' tax' on individual income over $1M, but it does NOT take effect until January 1, 2028 (first returns 2029) and is expected to face legal challenges - it has no effect on 2026 wage taxation.",
+      "sources": [
+        "https://dor.wa.gov/",
+        "https://taxfoundation.org/location/washington/",
+        "https://dor.wa.gov/taxes-rates/other-taxes/capital-gains-tax",
+        "https://www.klgates.com/Washington-Legislature-Adopts-Income-Tax-and-Changes-to-Estate-Tax-3-20-2026"
+      ]
+    },
+    {
+      "state": "West Virginia",
+      "abbr": "WV",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [
+        {
+          "upTo": 10000,
+          "rate": 0.0211
+        },
+        {
+          "upTo": 25000,
+          "rate": 0.0281
+        },
+        {
+          "upTo": 40000,
+          "rate": 0.0316
+        },
+        {
+          "upTo": 60000,
+          "rate": 0.0422
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0458
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 10000,
+          "rate": 0.0211
+        },
+        {
+          "upTo": 25000,
+          "rate": 0.0281
+        },
+        {
+          "upTo": 40000,
+          "rate": 0.0316
+        },
+        {
+          "upTo": 60000,
+          "rate": 0.0422
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0458
+        }
+      ],
+      "notes": "WV taxes wage income with a 5-bracket graduated structure. 2026 rates reflect SB 392 (2026 session), a 5% across-the-board cut signed 3/31/2026, effective 6/12/2026 but RETROACTIVE to Jan 1, 2026: 2.11% / 2.81% / 3.16% / 4.22% / 4.58% (top rate, down from 4.82% in 2025). Verified against the WV Tax Division official 2026 bracket page. NO state standard deduction - WV uses personal exemptions: $2,000 per exemption (taxpayer + spouse + each dependent), or $500 if zero exemptions. Same bracket thresholds apply to Single, MFJ, and HOH; Married Filing Separately uses HALVED thresholds ($5k/$12.5k/$20k/$30k). Social Security benefits are 100% exempt for tax year 2026 (final year of 3-year phase-out: 35% 2024, 65% 2025, 100% 2026), regardless of income. No local/city income taxes (municipalities levy flat-dollar City Service/B&O fees, not income tax). HB 2526 (2023) trigger-based provisions may cut rates further in future years based on surplus revenue.",
+      "sources": [
+        "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx",
+        "https://tax.wv.gov/Individuals/SeniorCitizens/Pages/SeniorCitizenSocialSecurityModification.aspx",
+        "https://tax.thomsonreuters.com/news/west-virginia-cuts-personal-income-tax-rates/",
+        "https://taxnews.ey.com/news/2026-0864-west-virginia-law-lowers-personal-income-tax-rate-retroactive-to-january-1-2026-updated-withholding-formula-is-now-available"
+      ]
+    },
+    {
+      "state": "Wisconsin",
+      "abbr": "WI",
+      "hasIncomeTax": true,
+      "kind": "graduated",
+      "flatRate": 0,
+      "standardDeductionSingle": 13960,
+      "standardDeductionMFJ": 25840,
+      "bracketsSingle": [
+        {
+          "upTo": 15110,
+          "rate": 0.035
+        },
+        {
+          "upTo": 51950,
+          "rate": 0.044
+        },
+        {
+          "upTo": 332720,
+          "rate": 0.053
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0765
+        }
+      ],
+      "bracketsMFJ": [
+        {
+          "upTo": 20150,
+          "rate": 0.035
+        },
+        {
+          "upTo": 69260,
+          "rate": 0.044
+        },
+        {
+          "upTo": 443630,
+          "rate": 0.053
+        },
+        {
+          "upTo": -1,
+          "rate": 0.0765
+        }
+      ],
+      "notes": "Wisconsin uses a 4-bracket graduated income tax for tax year 2026: 3.50%, 4.40%, 5.30%, and a top 7.65%. Brackets are inflation-adjusted annually (2026 figures shown; do not confuse with 2025 thresholds of ~$14,680/$50,480/$323,290 single). The state remains graduated — proposed flat-rate legislation was not enacted; the 2025-27 budget adjusted lower brackets. Standard deduction is a sliding scale that PHASES OUT as income rises (not a fixed amount): max $13,960 single / $25,840 MFJ shown, phasing toward $0 at higher incomes (begins phaseout ~$20,119 single / ~$29,039 MFJ). Personal exemption: $700 per filer/dependent ($1,400 MFJ), plus extra $250 if 65+. No local/city income taxes in Wisconsin. Social Security benefits are fully EXEMPT. Most other retirement income (pensions, IRA, 401k) is taxable; a limited retirement-income subtraction (up to $5,000) applies for those 65+ under AGI thresholds; certain government/military pensions are fully exempt.",
+      "sources": [
+        "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+        "https://taxfoundation.org/location/wisconsin/",
+        "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+        "https://www.revenue.wi.gov/Pages/Individuals/income.aspx"
+      ]
+    },
+    {
+      "state": "Wyoming",
+      "abbr": "WY",
+      "hasIncomeTax": false,
+      "kind": "none",
+      "flatRate": 0,
+      "standardDeductionSingle": 0,
+      "standardDeductionMFJ": 0,
+      "bracketsSingle": [],
+      "bracketsMFJ": [],
+      "notes": "Wyoming has NO state individual income tax on wages or any other personal income, and no local/city income taxes. Confirmed for tax year 2026: Tax Foundation lists Wyoming as having no individual income tax and ranks it 1st on the 2026 State Tax Competitiveness Index. No standard deduction or personal exemption exists because there is no income tax. Wyoming does not tax wages, salaries, interest, dividends, capital gains, or retirement/Social Security income. State revenue relies primarily on mineral severance taxes, property taxes, and a 4.00% state sales tax (avg combined state+local ~5.36%). No individual income tax filing is required. Status is statutorily stable for 2026 with no income tax planned.",
+      "sources": [
+        "https://revenue.wyo.gov/",
+        "https://taxfoundation.org/location/wyoming/",
+        "https://taxfoundation.org/statetaxindex/states/wyoming/"
+      ]
+    }
+  ]
+}

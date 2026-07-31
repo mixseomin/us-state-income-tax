@@ -1,0 +1,316 @@
+state,abbr,filing_status,income_up_to,rate
+Alabama,AL,single,500,0.02
+Alabama,AL,single,3000,0.04
+Alabama,AL,single,and above,0.05
+Alabama,AL,mfj,1000,0.02
+Alabama,AL,mfj,6000,0.04
+Alabama,AL,mfj,and above,0.05
+Arizona,AZ,single,and above,0.025
+Arizona,AZ,mfj,and above,0.025
+Arkansas,AR,single,5599,0
+Arkansas,AR,single,11199,0.02
+Arkansas,AR,single,15999,0.03
+Arkansas,AR,single,26399,0.034
+Arkansas,AR,single,and above,0.039
+Arkansas,AR,mfj,5599,0
+Arkansas,AR,mfj,11199,0.02
+Arkansas,AR,mfj,15999,0.03
+Arkansas,AR,mfj,26399,0.034
+Arkansas,AR,mfj,and above,0.039
+California,CA,single,11079,0.01
+California,CA,single,26264,0.02
+California,CA,single,41452,0.04
+California,CA,single,57542,0.06
+California,CA,single,72724,0.08
+California,CA,single,371479,0.093
+California,CA,single,445771,0.103
+California,CA,single,742953,0.113
+California,CA,single,1000000,0.123
+California,CA,single,and above,0.133
+California,CA,mfj,22158,0.01
+California,CA,mfj,52528,0.02
+California,CA,mfj,82904,0.04
+California,CA,mfj,115084,0.06
+California,CA,mfj,145448,0.08
+California,CA,mfj,742958,0.093
+California,CA,mfj,891542,0.103
+California,CA,mfj,1000000,0.113
+California,CA,mfj,1485906,0.123
+California,CA,mfj,and above,0.133
+Colorado,CO,single,and above,0.044
+Colorado,CO,mfj,and above,0.044
+Connecticut,CT,single,10000,0.02
+Connecticut,CT,single,50000,0.045
+Connecticut,CT,single,100000,0.055
+Connecticut,CT,single,200000,0.06
+Connecticut,CT,single,250000,0.065
+Connecticut,CT,single,500000,0.069
+Connecticut,CT,single,and above,0.0699
+Connecticut,CT,mfj,20000,0.02
+Connecticut,CT,mfj,100000,0.045
+Connecticut,CT,mfj,200000,0.055
+Connecticut,CT,mfj,400000,0.06
+Connecticut,CT,mfj,500000,0.065
+Connecticut,CT,mfj,1000000,0.069
+Connecticut,CT,mfj,and above,0.0699
+Delaware,DE,single,2000,0
+Delaware,DE,single,5000,0.022
+Delaware,DE,single,10000,0.039
+Delaware,DE,single,20000,0.048
+Delaware,DE,single,25000,0.052
+Delaware,DE,single,60000,0.0555
+Delaware,DE,single,and above,0.066
+Delaware,DE,mfj,2000,0
+Delaware,DE,mfj,5000,0.022
+Delaware,DE,mfj,10000,0.039
+Delaware,DE,mfj,20000,0.048
+Delaware,DE,mfj,25000,0.052
+Delaware,DE,mfj,60000,0.0555
+Delaware,DE,mfj,and above,0.066
+District of Columbia,DC,single,10000,0.04
+District of Columbia,DC,single,40000,0.06
+District of Columbia,DC,single,60000,0.065
+District of Columbia,DC,single,250000,0.085
+District of Columbia,DC,single,500000,0.0925
+District of Columbia,DC,single,1000000,0.0975
+District of Columbia,DC,single,and above,0.1075
+District of Columbia,DC,mfj,10000,0.04
+District of Columbia,DC,mfj,40000,0.06
+District of Columbia,DC,mfj,60000,0.065
+District of Columbia,DC,mfj,250000,0.085
+District of Columbia,DC,mfj,500000,0.0925
+District of Columbia,DC,mfj,1000000,0.0975
+District of Columbia,DC,mfj,and above,0.1075
+Georgia,GA,single,and above,0.0499
+Georgia,GA,mfj,and above,0.0499
+Hawaii,HI,single,9600,0.014
+Hawaii,HI,single,14400,0.032
+Hawaii,HI,single,19200,0.055
+Hawaii,HI,single,24000,0.064
+Hawaii,HI,single,36000,0.068
+Hawaii,HI,single,48000,0.072
+Hawaii,HI,single,125000,0.076
+Hawaii,HI,single,175000,0.079
+Hawaii,HI,single,225000,0.0825
+Hawaii,HI,single,275000,0.09
+Hawaii,HI,single,325000,0.1
+Hawaii,HI,single,and above,0.11
+Hawaii,HI,mfj,19200,0.014
+Hawaii,HI,mfj,28800,0.032
+Hawaii,HI,mfj,38400,0.055
+Hawaii,HI,mfj,48000,0.064
+Hawaii,HI,mfj,72000,0.068
+Hawaii,HI,mfj,96000,0.072
+Hawaii,HI,mfj,250000,0.076
+Hawaii,HI,mfj,350000,0.079
+Hawaii,HI,mfj,450000,0.0825
+Hawaii,HI,mfj,550000,0.09
+Hawaii,HI,mfj,650000,0.1
+Hawaii,HI,mfj,and above,0.11
+Idaho,ID,single,and above,0.053
+Idaho,ID,mfj,and above,0.053
+Illinois,IL,single,and above,0.0495
+Illinois,IL,mfj,and above,0.0495
+Indiana,IN,single,and above,0.0295
+Indiana,IN,mfj,and above,0.0295
+Iowa,IA,single,and above,0.038
+Iowa,IA,mfj,and above,0.038
+Kansas,KS,single,23000,0.052
+Kansas,KS,single,and above,0.0558
+Kansas,KS,mfj,46000,0.052
+Kansas,KS,mfj,and above,0.0558
+Kentucky,KY,single,and above,0.035
+Kentucky,KY,mfj,and above,0.035
+Louisiana,LA,single,and above,0.03
+Louisiana,LA,mfj,and above,0.03
+Maine,ME,single,27400,0.058
+Maine,ME,single,64850,0.0675
+Maine,ME,single,and above,0.0715
+Maine,ME,mfj,54850,0.058
+Maine,ME,mfj,129750,0.0675
+Maine,ME,mfj,and above,0.0715
+Maryland,MD,single,1000,0.02
+Maryland,MD,single,2000,0.03
+Maryland,MD,single,3000,0.04
+Maryland,MD,single,100000,0.0475
+Maryland,MD,single,125000,0.05
+Maryland,MD,single,150000,0.0525
+Maryland,MD,single,250000,0.055
+Maryland,MD,single,500000,0.0575
+Maryland,MD,single,1000000,0.0625
+Maryland,MD,single,and above,0.065
+Maryland,MD,mfj,1000,0.02
+Maryland,MD,mfj,2000,0.03
+Maryland,MD,mfj,3000,0.04
+Maryland,MD,mfj,150000,0.0475
+Maryland,MD,mfj,175000,0.05
+Maryland,MD,mfj,225000,0.0525
+Maryland,MD,mfj,300000,0.055
+Maryland,MD,mfj,600000,0.0575
+Maryland,MD,mfj,1200000,0.0625
+Maryland,MD,mfj,and above,0.065
+Massachusetts,MA,single,1107750,0.05
+Massachusetts,MA,single,and above,0.09
+Massachusetts,MA,mfj,1107750,0.05
+Massachusetts,MA,mfj,and above,0.09
+Michigan,MI,single,and above,0.0425
+Michigan,MI,mfj,and above,0.0425
+Minnesota,MN,single,33310,0.0535
+Minnesota,MN,single,109430,0.068
+Minnesota,MN,single,203150,0.0785
+Minnesota,MN,single,and above,0.0985
+Minnesota,MN,mfj,48700,0.0535
+Minnesota,MN,mfj,193480,0.068
+Minnesota,MN,mfj,337930,0.0785
+Minnesota,MN,mfj,and above,0.0985
+Mississippi,MS,single,10000,0
+Mississippi,MS,single,and above,0.04
+Mississippi,MS,mfj,10000,0
+Mississippi,MS,mfj,and above,0.04
+Missouri,MO,single,1348,0
+Missouri,MO,single,2696,0.02
+Missouri,MO,single,4044,0.025
+Missouri,MO,single,5392,0.03
+Missouri,MO,single,6740,0.035
+Missouri,MO,single,8088,0.04
+Missouri,MO,single,9436,0.045
+Missouri,MO,single,and above,0.047
+Missouri,MO,mfj,1348,0
+Missouri,MO,mfj,2696,0.02
+Missouri,MO,mfj,4044,0.025
+Missouri,MO,mfj,5392,0.03
+Missouri,MO,mfj,6740,0.035
+Missouri,MO,mfj,8088,0.04
+Missouri,MO,mfj,9436,0.045
+Missouri,MO,mfj,and above,0.047
+Montana,MT,single,47500,0.047
+Montana,MT,single,and above,0.0565
+Montana,MT,mfj,95000,0.047
+Montana,MT,mfj,and above,0.0565
+Nebraska,NE,single,4130,0.0246
+Nebraska,NE,single,24760,0.0351
+Nebraska,NE,single,and above,0.0455
+Nebraska,NE,mfj,8260,0.0246
+Nebraska,NE,mfj,49520,0.0351
+Nebraska,NE,mfj,and above,0.0455
+New Jersey,NJ,single,20000,0.014
+New Jersey,NJ,single,35000,0.0175
+New Jersey,NJ,single,40000,0.035
+New Jersey,NJ,single,75000,0.05525
+New Jersey,NJ,single,500000,0.0637
+New Jersey,NJ,single,1000000,0.0897
+New Jersey,NJ,single,and above,0.1075
+New Jersey,NJ,mfj,20000,0.014
+New Jersey,NJ,mfj,50000,0.0175
+New Jersey,NJ,mfj,70000,0.0245
+New Jersey,NJ,mfj,80000,0.035
+New Jersey,NJ,mfj,150000,0.05525
+New Jersey,NJ,mfj,500000,0.0637
+New Jersey,NJ,mfj,1000000,0.0897
+New Jersey,NJ,mfj,and above,0.1075
+New Mexico,NM,single,5500,0.015
+New Mexico,NM,single,16500,0.032
+New Mexico,NM,single,33500,0.043
+New Mexico,NM,single,66500,0.047
+New Mexico,NM,single,210000,0.049
+New Mexico,NM,single,and above,0.059
+New Mexico,NM,mfj,8000,0.015
+New Mexico,NM,mfj,25000,0.032
+New Mexico,NM,mfj,50000,0.043
+New Mexico,NM,mfj,100000,0.047
+New Mexico,NM,mfj,315000,0.049
+New Mexico,NM,mfj,and above,0.059
+New York,NY,single,8500,0.039
+New York,NY,single,11700,0.044
+New York,NY,single,13900,0.0515
+New York,NY,single,80650,0.054
+New York,NY,single,215400,0.059
+New York,NY,single,1077550,0.0685
+New York,NY,single,5000000,0.0965
+New York,NY,single,25000000,0.103
+New York,NY,single,and above,0.109
+New York,NY,mfj,17150,0.039
+New York,NY,mfj,23600,0.044
+New York,NY,mfj,27900,0.0515
+New York,NY,mfj,161550,0.054
+New York,NY,mfj,323200,0.059
+New York,NY,mfj,2155350,0.0685
+New York,NY,mfj,5000000,0.0965
+New York,NY,mfj,25000000,0.103
+New York,NY,mfj,and above,0.109
+North Carolina,NC,single,and above,0.0399
+North Carolina,NC,mfj,and above,0.0399
+North Dakota,ND,single,48475,0
+North Dakota,ND,single,244825,0.0195
+North Dakota,ND,single,and above,0.025
+North Dakota,ND,mfj,80975,0
+North Dakota,ND,mfj,298075,0.0195
+North Dakota,ND,mfj,and above,0.025
+Ohio,OH,single,26050,0
+Ohio,OH,single,and above,0.0275
+Ohio,OH,mfj,26050,0
+Ohio,OH,mfj,and above,0.0275
+Oklahoma,OK,single,3750,0
+Oklahoma,OK,single,4900,0.025
+Oklahoma,OK,single,7200,0.035
+Oklahoma,OK,single,and above,0.045
+Oklahoma,OK,mfj,7500,0
+Oklahoma,OK,mfj,9800,0.025
+Oklahoma,OK,mfj,14400,0.035
+Oklahoma,OK,mfj,and above,0.045
+Oregon,OR,single,4550,0.0475
+Oregon,OR,single,11400,0.0675
+Oregon,OR,single,125000,0.0875
+Oregon,OR,single,and above,0.099
+Oregon,OR,mfj,9100,0.0475
+Oregon,OR,mfj,22800,0.0675
+Oregon,OR,mfj,250000,0.0875
+Oregon,OR,mfj,and above,0.099
+Pennsylvania,PA,single,and above,0.0307
+Pennsylvania,PA,mfj,and above,0.0307
+Rhode Island,RI,single,82050,0.0375
+Rhode Island,RI,single,186450,0.0475
+Rhode Island,RI,single,and above,0.0599
+Rhode Island,RI,mfj,82050,0.0375
+Rhode Island,RI,mfj,186450,0.0475
+Rhode Island,RI,mfj,and above,0.0599
+South Carolina,SC,single,30000,0.0199
+South Carolina,SC,single,and above,0.0521
+South Carolina,SC,mfj,30000,0.0199
+South Carolina,SC,mfj,and above,0.0521
+Utah,UT,single,and above,0.0445
+Utah,UT,mfj,and above,0.0445
+Vermont,VT,single,45400,0.0335
+Vermont,VT,single,110050,0.066
+Vermont,VT,single,229550,0.076
+Vermont,VT,single,and above,0.0875
+Vermont,VT,mfj,75850,0.0335
+Vermont,VT,mfj,183400,0.066
+Vermont,VT,mfj,279450,0.076
+Vermont,VT,mfj,and above,0.0875
+Virginia,VA,single,3000,0.02
+Virginia,VA,single,5000,0.03
+Virginia,VA,single,17000,0.05
+Virginia,VA,single,and above,0.0575
+Virginia,VA,mfj,3000,0.02
+Virginia,VA,mfj,5000,0.03
+Virginia,VA,mfj,17000,0.05
+Virginia,VA,mfj,and above,0.0575
+West Virginia,WV,single,10000,0.0211
+West Virginia,WV,single,25000,0.0281
+West Virginia,WV,single,40000,0.0316
+West Virginia,WV,single,60000,0.0422
+West Virginia,WV,single,and above,0.0458
+West Virginia,WV,mfj,10000,0.0211
+West Virginia,WV,mfj,25000,0.0281
+West Virginia,WV,mfj,40000,0.0316
+West Virginia,WV,mfj,60000,0.0422
+West Virginia,WV,mfj,and above,0.0458
+Wisconsin,WI,single,15110,0.035
+Wisconsin,WI,single,51950,0.044
+Wisconsin,WI,single,332720,0.053
+Wisconsin,WI,single,and above,0.0765
+Wisconsin,WI,mfj,20150,0.035
+Wisconsin,WI,mfj,69260,0.044
+Wisconsin,WI,mfj,443630,0.053
+Wisconsin,WI,mfj,and above,0.0765
